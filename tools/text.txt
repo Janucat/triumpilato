@@ -1,25 +1,860 @@
-“Smettila di perdere tempo, stai combattendo contro i mulini a vento!”
-Questa espressione, che avremo di certo sentito mille volte, deriva da un capitolo del capolavoro di Cervantes, nel quale il temerario hidalgo Don Chisciotte, convinto di essere un cavaliere errante, accompagnato dal suo fedele scudiero Sancho Panza, intraprende un’improbabile battaglia contro dei mulini a vento, le cui ombre gli erano parse dei pericolosi giganti. 
-Lo scontro ha, naturalmente, un esito negativo: Don Chisciotte, colpito dalle pale, rotola giù dal suo cavallo Ronzinante, subendo una clamorosa sconfitta. La scena è senza dubbio amara e tragicomica, da sempre vista come il duello di un matto contro un nemico immaginario, apparentemente inutile da combattere.
-Ma è veramente questa l’unica chiave di lettura?
-Io credo che Cervantes abbia voluto in realtà affrontare una questione ben più profonda; non importa che i mulini siano soltanto dei mulini, oppure dei pericolosi giganti, ciò che importa è quello che davvero rappresentano: ciò per cui scegliamo di lottare. 
-La domanda, quindi, diventa un’altra: per cosa vale la pena combattere? Quando una battaglia può essere ritenuta giusta e non un’inutile perdita di tempo? E soprattutto: chi lo decide?
-Questa diversa chiave di lettura emerge anche in un’altra magnifica opera: il Cyrano de Bergerac di Rostand. Vi è una scena, infatti, dove l'eroe dal lungo naso affronta a parole il “cattivo” dell’opera, il conte De Guiche che, per intimidirlo, lo paragona a Don Chisciotte: “Vogliate meditare su quel libro medesimo,” dice De Guiche “Sul capitolo dei mulini…”
-E continua giungendo a palesare la sua minaccia: “Che i grandi bracci, in vortice con impeto ribelle, vi scaglino nel fango…” 
-Ma la risposta di Cyrano è inaspettata: “...Oppure tra le stelle!”, sottintendendo che qualunque battaglia, anche contro nemici immaginari, può elevare l’individuo e rappresentare molto più di una sconfitta.
-I due personaggi, Don Chisciotte e Cyrano, in effetti, hanno una caratteristica in comune: sono entrambi dei grandi idealisti che, per inseguire i loro sogni, sono disposti ad affrontare il mondo intero. Don Chisciotte continua a combattere per la sua “immaginaria” dama Dulcinea, personificazione del concetto stesso di “ideale”; Cyrano, d’altra parte, è pronto a sfidare chiunque non approvi la sua libertà d’animo affermando con fierezza che dispiacere gli piace e che dell’odio si diletta. 
-La bellezza del capitolo sui mulini a vento sta proprio in questo: vedere un uomo che combatte per ciò che ritiene giusto. Sono mulini o sono giganti? Importa davvero? 
-Viviamo in un mondo in cui troppo spesso ci viene detto che i nostri nemici non sono altro che “mulini a vento”. 
-Il recente caso della Global Sumud Flotilla è emblematico al riguardo: molti hanno definito la missione di portare aiuti umanitari in Palestina come “inutile”, “vana”, “controproducente” ... Insomma, chi ha partecipato è stato accusato di aver sprecato il suo tempo perché nulla si poteva ottenere da quell’azione: l’equipaggio stava solo combattendo i mulini a vento. 
-Quando un uomo, in Cina, poco dopo la protesta di piazza Tienanmen del 1989, protestò parandosi davanti ai carri armati per impedirne il passaggio, firmò per sempre la sua condanna a morte. Anche quel gesto fu considerato insignificante e inutile: quell'uomo stava solo combattendo i mulini a vento. 
-Questa politica basata sullo screditare chi si scaglia contro nemici “troppo grandi” ci dimostra quanto potere potremmo avere se solo non ci lasciassimo scoraggiare; i potenti temono i “Don Chisciotte”, perché sono incontenibili e, spesso, perseverando, riescono a vincere. E se non vincono preparano la strada a futuri e memorabili successi.
-Ogni epoca ha avuto i suoi “Don Chisciotte” e, da sempre, chi sceglie di opporsi alla massa e continuare a combattere per i propri ideali, diventa un pericolo per la società “conformata”, che ci vuole tutti uguali, arrendevoli, e rinchiusi nella “caverna di Platone”. 
-Proprio come il filosofo Socrate, Don Chisciotte, con le sue gesta, sembra quasi essere un “tafano” che, pungendo il mondo, rende evidente il claustrofobico degrado di una società corrotta e oppressa dai tiranni. È alla ricerca di una verità che tutti gli negano, perché lontana da quella universalmente accettata; guarda il mondo da una prospettiva tutta sua, desiderandolo libero e senza ingiustizie.
-Don Chisciotte è un eroe imperfetto, che nel corso del romanzo si troverà a fare più errori che conquiste; è un personaggio così efficace perché è umano, fragile e pieno di crepe proprio come tutti noi lettori. Andando avanti con la storia, finiremo sempre col tifare per lui; Don Chisciotte è uno specchio che ci sprona ad agire, a prendere in mano la nostra vita e a viverla come protagonisti, senza mai essere passivi. Don Chisciotte ci fa capire che, se si agisce, non ci sarà mai alcuna disfatta. E se scopriamo che i nemici contro cui abbiamo lottato non sono altro che mulini, non importa. Bisogna sempre andare avanti e intraprendere nuove battaglie e, prima o poi, affronteremo i veri giganti e avremo l’opportunità di batterli.
-Grazie a tutti i Don Chisciotte della storia, tantissimi giganti che ci spacciavano per mulini sono stati sconfitti; e ogni folle cavaliere errante, che ha agito senza preoccuparsi delle conseguenze difendendo i suoi ideali, è diventato immortale. Battaglie impensabili sono state vinte, barriere invalicabili sono state abbattute, risultati insperati sono stati ottenuti. E ogni piccola grande conquista è nata dalla follia di un Don Chisciotte.
+# INTRODUZIONE
 
-Mi vuoi dire, caro Sancho, che dovrei tirarmi indietro / perché il Male ed il Potere hanno un aspetto così tetro? / Dovrei anche rinunciare ad un po' di dignità, / farmi umile e accettare che sia questa la realtà? 
-Il Potere è l'immondizia della storia degli umani / e anche se siamo soltanto due romantici rottami, / sputeremo il cuore in faccia all'ingiustizia giorno e notte: / siamo i "Grandi della Mancha", / Sancho Panza... e Don Chisciotte!
-~ Francesco Guccini, Don Chisciotte (2000)
+pensa che figo se Muggia e foggia si fondessero in fuggia o moggia ωDario moggia???? siω
+non volgio foggiasci a cassa mia
+Fermo là ho avuto idea: scriviamo tutto così robe a cavoloo cioè tutto un discorso così incomprensibile? un flusso di coscienza bello il fulosso [REDATTO]. Sembra una razza di cane un fulosso tedesco umbro ugro finnico.
 
+tipo sì, magari poi lo curo un po' Top 10 regjoni di italia:
+10: [REDATTO]
+9: Sesso (Vicino a reggio emilia)
+8: Tumore alla tiroide
+70: Monte Olimpo
+6: Hazbin hotel (Ostia Lido)
+5: Zindis (frazione di muggia)
+4: Aosta
+3: Ao (Roma)
+2: Bitonto
+1: Veneto (VENETO FOREVERRRRR)
 
+Tier list 
+FAMMI FARE LA TIER LIST DEI TIER DELLA TITITITITITTI SE metto immagini poi le ricopianom? A mano libera certo metti crimson mentone dei fantagenitale; eccomi scusa [REDATTO] mi ha scritot 
+
+ho messo crimsone mentone, cosa ne pensì? pensò che mi sto eccitando
+
+S: G Toronto, Trotono, Totorono
+S, A
+A: CF
+H  J
+
+Skibidi! Gilgamesh, the ultimate goon of Uruk, flexes his sigma energy as he lifts mountains and battles foes like a true dank hero. This tale, lowkey ancient, was first jotted down by a Babylonian scribe, but our boy Gilgamesh was probably chilling way before that. He gets bored being the strongest, so the gods send Enkidu, a wild man who gives him a run for his money. They fight, but no edge here, just instant besties. They ship off to slay Humbaba in the Cedar Forest, trapping him with winds, and boom, monster down! But the gods are salty after they take out the Bull of Heaven. Enkidu bites the dust, leaving Gilgamesh to ponder life and death. Now he is on a quest, not just for glory, but for immortality. Epic vibes only
+
+chatgpt ahhh gilgamesh ^^^
+yo were are you [REDATTO]? you left me here, just to suffffeeerr
+
+Classifica numeri da 1-10 dal peggiore al migliore 
+
+10. 10
+9. 8
+8. 4
+7. 7
+6. 5
+5. 6 
+4. 2 
+3. 1
+2. 3
+1. 9
+
+Ok ma Trento e Trieste?
+Treste
+Ok ti iscrivo per il cancro
+
+# THE HORSE IS HERE
+
+Il seguente testo, scritto da Billy Mor, è un poema dove l'autore descrive la sua esperienza dopo aver bevuto mezzo litro di Coop Cola a sua insaputa in un bordello. Si può notare lo stile romantico simile a quello di Coleridge e di Renzi.
+
+Rimembro la sera dove quando bevvi
+la magica bevanda di cooperata fattura
+e cominciai a ballare in tondo
+procurandomi della testa una frattura
+cadendo in quel del mio animo profondo
+
+Tanto dispiacere e forza ebbi
+nel poggiarmi su quel lezzo divano
+che le mie gambe erano tanto stanche
+e sentivo magia nel mio deretano
+e tantocchè nelle mie anche
+
+Perchance.
+
+Vidi tutto nero, ma non mi piacque
+infatti razzista ero fino in fondo
+poi vidi tutto bianco, ma non mi piacque
+infatti il paradiso mi parve in profondo
+e di morir pensier mi nacque
+Poi quanti colori che vidi, tante erano le dita
+che di piedi mani e altro potevo contare
+infatti di arti ne vidi altri, attaccati
+all'altezza del petto, come corona di nobile
+
+Vidi una grande figura, pareva di fuoco
+aveva un unico capello, come tutti fusi assieme
+pensai a come potesse tagliarlo ma il pensier
+si spense appena lui si avvicinò.
+
+Mi prese e mi scottò, dicendo:
+"non trascrivere ciò che sto dicendo"
+quindi non lo trascriverò
+
+Poi mi diresse verso altro essere,
+a forma di cavallo, che prese vantaggio del
+mio corpo per mezz'ora e per mezz'ora
+restò a fumare dopo il coito
+
+Ricordo che mi spensi e mi rialzai
+pieno, fino all'orlo
+di pensieri.
+
+Perchance.
+
+~ Billy Mor, "THE HORSE IS HERE", 1867
+
+## ANAL-ISI DEL PRECEDENTE TESTO
+
+Esponente del più puro romanticismo, Billy Mor ci racconta le sue avventure psichedeliche in seguito al contatto con una bevanda non comune, specifica del villaggio di origine celtica coopus (Da cui il contemporaneo marchio di supermercati Coop, peraltro). Qui tal bevanda, la coop cola, assume il forte simbolismo della fuga dall’ordinario; della follia nel senso più pirandelliano del termine, ossia in quanto distruzione delle norme sociali più opprimenti nei confronti delle persone in cerca di libertà. Nel testo, la bevanda porta a una danza (Quasi come si trattasse di un rito di passaggio) e a una successiva frattura del cranio, da intendere come la separazione dell'anima dal corpo e dalla razionalità. Da notare l'uso efficace di decasillabi slegati con accenti gravi su prima, terza e decima sillaba (Purtroppo, però, questi virtuosismi stilistici si percepiscono solo in lingua originale, ossia il dialetto norvegese delle Svalbard, ecco ad esempio il primo verso in lingua originale: Ec Remembreken Zeren Ver Cum Trinkaren). Nel verso seguente, Billy Mor siede su un divano e, tramite il suo deretano, percepisce un cambiamento: un’innovativa decostruzione del pensiero illuminista (!). La rivoluzione e l’irrazionalità, per l’autore, non vengono dalla mente, bensì dalla più emotiva parte del corpo, l’ano. È anche da intendere come invettiva verso i colleghi, come satira verso le loro poesie smielate sulla bellezza della mente: Billy Mor se ne lava le mani, e forse anche qualcos'altro. Infine, la prima sezione di testo finisce con la formula Perchance; il viaggio è iniziato e, con questa frase (o forse onomatopea) Billy Mor specifica che nulla sarà più come prima. Perchance assume il significato di una preghiera silenziosa, di un invito allo spegnere i cervelli per non razionalizzare la lettura ma per vivere l'esperienza della follia. Lo stesso Billy Mor avrebbe ripudiato un'analisi del suo testo, ma ora è morto, dunque non ci interessa. Perchance, forse, non significa proprio nulla e ciò non ci stupirebbe. C'è chi teorizza simuli il rumore emesso da tamburi usati nei rituali per entrar in catalessi e nemmeno ciò stupirebbe. C'è chi teorizza che Perchance sia una formula contenuta in testi norvegesi e ciò neanche ci stupirebbe. Billy Mor, nel suo ultimo saggio “Vi spiego come mai non avete capito nulla” del 1889, critica la ricerca insensata di un senso nelle cose, spiegando che “forse Perchance sono gli amici che ci siamo fatti durante il viaggio”. La parte più criptica del testo si apre con una descrizione visiva, seguita da un commento umoristico ma che prende in giro il razzismo grezzo che molti colleghi dell'autore condividevano; la frase “vidi nero, non mi piacque” viene sovvertita dal verso “vidi bianco, non mi piacque” da vedere come ammonimento: coloro che etichettano tutto mai troveranno la felicità. I razzisti, finché vedranno il male in un semplice colore, mai troveranno il bene. L'autore paragona la visione dei colori a un delirio pre-morte, collegando il numero di tonalità al numero di arti che vede; non quattro ma molti più, uscenti dal petto come “corona di nobile”. L'autore, dopo il delirio, ha un incontro con un'entità che pare una fiamma, chiara citazione al canto 24 dell’inferno e alla pena destinata ai consiglieri di frode. È dotato di un unico capello, dettaglio strano, ma che riassume il surreale e grottesco stile di Billy Mor; se il capello sia o no un simbolo non possiamo saperlo, ma possiamo senz'altro gioire di questi approfonditi dettagli. Molti, inoltre, dicono di aver letto cappello invece di capello e, a quanto pare, l'autore pubblicò due versioni differenti solo per confondere i lettori che più tentavano di districare il confuso gomitolo creato dal poeta. Questo Essere, quello in fiamme, giunge da Billy Mor e si spegne, non prima di aver scottato l’autore; la pseudo-fiamma ammonisce l’interlocutore con un apocalittico e biblico avvertimento: non trascrivere. L'autore non trascrive e noi, purtroppo, possiamo solo ipotizzare lo scambio che i due uomini potrebbero aver avuto: una discussione politica? Religiosa? Di stampo sociale? Un gruppo di giovani studenti, nel 1948, disse di aver recuperato un manoscritto contenente il dialogo e, per un po’, la massa si convinse dell'originalità del reperto. La pergamena diceva: “Che il vostro deretano (una costante nelle opere di Billy Mor) si alzi e voti ai referendum dell’[REDATTO] giugno”. Lo scritto, come le teste di Modigliani, si rivelò un falso e gli studenti furono decapitati (capita, mai scherzare con Billy Mor). Infine, dopo l'incontro con l'uomo fiamma vi è il colloquio più significativo (che dà per altro il titolo alla poesia): quello con il cavallo. Un incontro che termina con uno scambio di fluidi corporei, una fornicazione dalla durata di mezz'ora diventa simbolo di crescita intellettuale e dell’accogliere il sapere. Il cavallo, dopo aver compiuto l'atto, fuma, sprigionando la conoscenza rimasta latente nell'atto. Interessante il doppio uso del numero 30: questo non può significare nient'altro se non la dualità dell'uomo, che per mezz'ora (ossia la metà dell'intero) cerca la conoscenza e che per un'altra mezz'ora la diffonde. L'autore conclude con un enjambement: “Pieno, fino all'orlo / di pensieri” 
+Sognante, Billy Mor espande nello spazio i pensieri, come un flusso che prende spazio anche sul foglio. Non a caso il nostro poeta è considerato uno dei primi creatori della meta-narrazione. Il viaggio si conclude con la semplice, pratica e spirituale formula: Perchance. 
+
+~ Mr. O’lilby, “Analisi delle opere del più grande autore romantico (che non sono io, anche se sembra)”, 1950.  
+
+## SULL’AUTORE
+
+Billy Mor nasce all'età di tre anni nel 1834 nei pressi di Longyearbyen, in Norvegia. Figlio di artisti circensi norvegesi e fratello di un polacco adottato, morto suicida giovanissimo (Chiamato Milly Bor). Sin dall'infanzia, Billy Mor preferisce scrivere invece di pulire i denti di ippopotami e fare capriole, ragion per cui litiga aspramente con il padre e abbandona il circo di famiglia. Scopre il mondo all'età di diciannove anni quando, dopo lo scontro drastico avuto con i genitori, prende un aereo (anche se non esisteva ancora (senza fonte)) che però si schianta su due torri costruite al centro di una città svedese. Vivo dopo il tragico incidente, decide di prendere una barca per giungere in Regno Unito: ma la nave affonda e, in men che non si dica, Billy Mor rischia la vita due volte. Sull'orlo della pazzia conosce un altro autore in viaggio per le terre inglesi: Lioni Francesco, detto Checco. Quest'ultimo e Billy Mor scrivono poesie nel loro bizzarro viaggio durato due mesi e sei giorni in cui narrano le loro esperienze con alcuni rituali tipici di tribù del nord (Riti che ispirano l'opera massima del poeta, ossia The horse is here). Giunti a destinazione grazie a treni, navi e lunghe camminate sui ghiacciai, Checco Lioni e Billy Mor si separano per sempre. Il nostro poeta va infatti in Scozia a studiare le popolazioni celtiche, scrivendo saggi del calibro di “Riceltiche” e “Il rito del camaleonte”, dove il primo (1860) è una narrazione che sfrutta come espediente e come filo conduttore le ricette del posto e il secondo (1863) che parla di un particolare procedimento che consisteva nel colorarsi la pelle con una pittura altamente tossica e cercare di non morire. Scrive anche poesie soprattutto dopo viaggi psichici a base di erbe, spezie e coop cola, conosciamo: “The horse is here” (1867), “The bear is there” (1868) e “The morse is that” (1869). Questo trittico rappresenta la più riuscita trilogia di poesie romantiche, aventi come centro della narrazione l'amore per la natura, della coop cola e dell’irrazionalità. Nella prima, Billy Mor spegne la mente e consuma un rapporto con un cavallo; nella seconda, scappa da un orso (che simbolicamente rappresenta la forza bruta che tenta di schiacciare il pensiero critico) e infine, nella terza, Il poeta decifra un antico codice celtico e lo rinnova adattandolo a un sistema di suoni: il codice Morse (Che deriva proprio dal cognome Mor). I suoi testi continuano a uscire fino al 1885; nonostante molti sono convinti che per tutti gli anni settanta dell’ottocento non uscì alcuna poesia, la verità è che uscirono opere anche nella decade tra 1870 e il 1880 ma, secondo il critico cinese Ming-Ki On, “Le opere del periodo ebbero poca notorietà perché facevano schifo”. Nel 1885 Billy Mor lascia la Scozia e tenta di tornare in Norvegia, scoprendo però che tutta la sua famiglia è morta di una malattia misteriosa (Tranne il fratello che si è suicidato), il cui studio lo porterà alla scrittura del saggio medico “Strana malattia che fa comparire robe rosse sul corpo, storia e studio” (1887), che gli varrà il nobel per la medicina. Il suo approfondimento diventa così famoso che la malattia prende il suo nome, divenendo riconosciuta globalmente come il Morbilly o Morbillo. Nel 1889 scrive l'ultimo saggio “Vi spiego come mai non avete capito nulla”, deridendo tutti coloro che cercavano in modo paranoico di decifrare i suoi testi: famosa è la risposta che Billy Mor fa a un intervistatore che gli chiede:
+“Mi spiega come mai nel poema The horse is here delle parole non sono riportate?” 
+Billy Mor ride, poi schiaffeggia l’intervistatore e parla in celtico, danzando oscenamente. 
+Nel saggio Billy Mor consacra il suo ruolo di massacratore romantico, di folle scapigliato che deride tutti e tutto. Stufo di vivere, si rinchiude in casa sua e, ironia della sorte, muore inspiegabilmente (1892), diffondendo di mistero anche il suo decesso.  
+
+ipi
+o
+po
+pipi
+ipi
+o
+po
+pipi
+
+# FUORIUSCITO DALLO FONDO DI SACCO 
+
+Son fuoriuscito dallo cul de sac, oh, oh, oh
+dello sollazzo vano-oh.
+Son fuoriuscito dallo cul de sac, oh, oh, oh
+dello sollazzo vano-oh.
+Quando abbandono la mia dimora, mi sento tanto deliziato-oh
+Quando abbandono la mia dimora, mi sento tanto deliziato-oh
+
+Di te che eroghi salari
+Accalcato in lieti lochi
+Tra deretani su esaedri regolari
+Succubi di atroci linee di liuto
+Sorbi birra e ti poni in posizione supina
+Elegantone, tu non recepisci il mio verbo 
+Odi, non ti prendi pena
+Se informo te che sei in voga
+Prendimi in considerazione, come modello
+Non divengo calvo
+Al sol fin di un santuario del diletto
+Poiché conobbi come fratello il Bardo Bembo
+Mi considero il non vociare che divien sinfonia
+Se rimo tortuosamente su qualsivoglia tempo che io formo
+Colloco un tecnologico arnese auditivo
+Rimango placido nel mezzo di locomozione
+Affronto un lievitato genovese
+Altro che luculliano pasto da me, Mastro operaio
+Con manovali di livello do nuova vita
+Agli anfratti di un dì lieto nelle stanze di una locanda e meraviglio me
+Quando al baccanale creato si uniscono
+Che dopo mescolano vin e mi perdo nelli pensieri miei
+Mi perplime come mai or ora stiam discutendo riguardo all’uomo di latta nelle strade di un villaggetto-oh, oh oh.
+ 
+Son fuoriuscito dallo cul de sac, oh, oh, oh
+del sollazzo vano-oh.
+Son fuoriuscito dallo cul de sac, oh, oh, oh 
+del sollazzo vano-oh.
+Quando abbandono la mia dimora, mi sento tanto deliziato-oh
+Quando abbandono la mia dimora, mi sento tanto deliziato-oh
+
+Mi appassionan le lotte tra polli e tanto 
+Per tal motivo mi appellano come anziano
+È da giuovini porsi spuma sul pelo e plagiarlo dinanzi al riflesso 
+Son vetusto, punto
+E mi ispiro al tuo di olio ricciolo 
+Mi percepisco ristretto
+Come quando consumo un rapporto anale con un giovinotto blu, il qual dice
+“Io ti son avverso, chioma tortuosa!”
+Esprimo disappunto rimembrando notti varie
+Come di chi dice: “Che facciam?”
+Io detengo una pulzella dai facili costumi 
+Che costituisce birrificio, locanda e divan
+Resto in questo posto, poiché son rapace e questo è arbusto mio 
+Me, immortal dinanzi al degrado degli spettaculi in piazza
+Mi libro non possedendo piumaggio 
+In un di cuoio saggio sotto a un faro a olio
+E non vi è similitudine 
+Basta lo malto mescolato con luppolo 
+E la donzella che si prepara
+Al fin del fulgido posizionamento 
+Mi allieta il seno gonfio 
+Mi diletta la dama di mal aspetto
+Ho fame, ma ciò non costituisce alcuna cura 
+Se mi letizia come pasto un lievitato
+Nottata basata sullo argomento è ben voluta, Affettati ridotti in cilindri d’altezza notevole 
+Spettacolo e, se ciò non è tutto, che si dia principio alle danze! 
+
+Gli incroci, i duelli 
+Il baratto di pensieri 
+Plebei che son costituiti 
+di epiteti e patronimici
+accorrino messeri
+che qui c'è il sidro d’uva
+la carta dello tomo
+e gli accordi dello coro
+Carburante son rimembranze, messeri, e li giuochi
+Di morse leali, di osculi e di foco 
+Di qualunque atto, lugubre oppur lieto
+E non di atti lugubremente allettanti. 
+
+~ Chioma Tortuosa, Putatae Veritas, 1360 
+
+## PUTATAE VERITAS 
+
+Il precedente componimento lirico dell’autore medievale noto sol con illo nome fittizio di chioma tortuosa appartiene alla raccolta di poesia Putatae Veritates, le cui poesie contenute sono riportate qui sotto
+
+Lo secondo in mia opinione
+Di alcuna stirpe
+Lo dettame della foglia da cutanea eruzione
+Esausto et non lucido
+Confini
+Provengo dallo disco d’argento
+Consegna allo stregone
+Fuoriuscito dallo fondo di sacco 
+Giuda ego ipsum
+Nel villaggio dell’orrida plebaglia
+Lo tempo delli menzogneri
+Ossessioni di gradimento 
+Manicheismi
+Del viver poco m’è chiar 
+
+## LO SECONDO IN MIA OPINIONE
+
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+(ua, ua, ua, procediam)
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+
+Italici popolani decorosi, Italici dallo petto aureo
+Lo villaggio Italico è un villaggio con radici nelle mansioni
+Delli santi delli canzonieri delli mascalzoni  Esperti nelle navigazioni
+Ma ogni qualunque brama nelle mani la dama Maria
+Magistri delle terre celtiche che non si esprimono con alcun idioma al dì fuor del proprio
+Celti che mai trasmuteranno metodo di pagamento
+Celti i quali cavalcheranno ogni qualsivoglia momento dallo errato versante
+Per tali motivi coloro i quali si recano nella terra celtica fanno ritorno lievemente mutati
+Li barbari dalla oscura pigmentazione sono innatamente talentuosi nello giuoco del pallamaglio
+Posseggono le sinfonie nelle proprie carni e son dotati di un abnorme membro
+Li bianchi sulli verdi tavoli giacciono senza indumenti a coprir le zon pelviche 
+Ognun candido vir invidia lo membro abnorme
+Si narra che li Saraceni si dilettano nella scrittura inversa
+Muhammad mi ha riferito che io vergo all’inverso
+Ordunque ciò il quale è corretto rivela l'inverso suo
+E nel caso voi non condividiate il mio verbo, mi cruccio per vostro conto
+
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+(ua, ua, ua, procediam)
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+
+Le militie scarlatte rabberciarono lo Popolo
+Le militie peciate lo condussero al conflitto 
+Le militie viride vi si son deterse il deretano 
+Li scudieri della penisola son coloro meglio accolti
+Quando regnava lo pontefice le carrozze lasciavano il proprio punto di transito allo giusto posizionarsi della meridiana 
+Quando regnava lo pontefice noi eravam resi schiavi allo giusto posizionarsi della meridiana 
+Quando regnava lo pontefice noi non v’eravamo
+Poiché se v’eravamo noi la nostra sorte sarebbe stata l’impiccagione
+Approva li miei ideali sicché ti trovi un loco per la mansione 
+Approva li miei ideali e non subirai ingiurie 
+Approva li miei ideali e dal dì seguente diverrai un mio compare
+Pargolo, illo tempore qui vi era solo lotta per l'elezione
+Brami una carriera da bardo? Necessiti un incitamento
+Brami una carriera da funzionario? Necessiti un incitamento
+Brami un qualsivoglia mestiere? Necessiti un incitamento
+Sulla sponda di uno baratro necessiterò un incitamento
+
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+(ua, ua, ua, procediam)
+La seconda raccolta di poesie risulta sempre più ardua
+Per lo percorso dello bardo canzoniere
+La seconda raccolta di poesie risulta sempre più ardua
+
+Giuocatori della pallamaglio ricolmi di danaro che tallonano lo globo
+Bardi ricolmi di danaro che tallonano la notorietà 
+Feudatari ricolmi di danaro che tallonano le gentil damigelle
+Per mezzo della lotteria di base ho una gloriosa vincita, lo fato mi ha scelto
+Non ho alcuna consorte, potrem affermare ch’io condivida la magione con una pulzella
+Non ho alcuna mansione, potrem affermare ch’io mi stia dilettando nello apprendimento 
+Non mi considero una ladro di galline, potrem affermare ch’io colga l’attimo
+Potrem affermare, affermare, affermare un gran mucchio di menzogne
+Non scrutare lo Satanasso, divieni un bruto 
+Non immergerti nelle pagine del vir aracnideo, divieni un bruto
+Non udire le note dello bardo eretico, divieni un bruto
+Si paragoni il sopracitato a un dì passato nell’ecclesia
+I feudatari non son più quelli d’un tempo
+Le pulzelle non son più quelle d’un tempo
+Me medesimo non son più quello d’un tempo
+A rimanere immutata l’è soltanto la retorica
+
+~ Chioma Tortuosa, Putatae Veritas, 1360
+
+[REDATTO] lo sapevi che i gay non sono effettivamente l'origine degli arcobaleni? Gli arcobaleni derivano dalla bandiera della pace.
+
+# LIBERO: UNA STORIA CHE PARLA DI TE.
+
+È un pomeriggio d'autunno. Il cielo è grigio, le nuvole bluastre e scure cercano in tutti i modi di nascondere ciò che rimane del sole. L'aria è fredda e pungente, non hai vestiti abbastanza pesanti per restare fuori al freddo, ma sei lo stesso nel bosco, anche adesso. Il profumo penetrante della terra bagnata e della resina degli alti pini ti distrae per un momento dal tuo obiettivo. Pensi al bosco, alle montagne che lo racchiudono come se fosse un regalo che il destinatario non ha mai ricevuto, pensi alla tua famiglia, convinta che tu sia al sicuro nella vecchia baita di famiglia, con i tuoi amici. Un sospiro ti fa gonfiare il petto e senti l'aria scorrere nelle tue narici, fischiando lievemente. Senti il canto degli uccelli e un vicino fremere di fronde, mentre un piccolo animale sparisce fra i tronchi più profondi. Sai perché sei lì, da mesi lo sai. Ricominci a camminare, ogni passo rompe il rumoroso silenzio della natura, con un rumore artificiale, studiato e preciso. Tump. Tump. Tump. Ogni animale scappa nel sentire il ritmo di un uomo che cammina. Il sentiero si avvicina con una curva al lato della montagna calcarea. Ti fermi e puoi vedere attentamente il muschio che cresce in ogni piccola fessura del muro di roccia, come se fosse lui il collante che tiene uniti tutti i massi. Da vicino ogni piccola parte del muschio sembra un prato e ogni piccola pianta sembra un albero in mezzo ad esso. Ti abbassi e avvicini il tuo occhio come se fossi una piccola creatura che danza in quel prato. Come sarebbe vivere in un mondo così grande? Fantasticando ti allontani e fissi la parete di roccia che si erge maestosa in fronte a te. Hai addosso gli abiti rituali e la Luna è nel punto giusto. Appoggi la borsa di cuoio a terra davanti a te e tiri fuori gli appunti che avevi preparato. Nessun altro avrebbe potuto capirli, ma non era importante; non sarebbe più stato importante, nulla. Raccogli l'ultimo foglio e segui con cautela i movimenti che avevi preparato, prendi la daga rituale e completi la danza ferendoti il braccio sinistro, facendo attenzione a non colpire grosse vene o arterie. Rapidamente la tua mano sinistra si copre di sangue, ma il dolore ti può solo incoraggiare a continuare. La roccia trema davanti a te e il muschio cade secco in un'area circoscritta. Esegui la seconda danza, ferendoti la coscia sinistra. Il dolore è acuto e non ti permette di pensare; ma tu non stai pensando, lo stanno facendo Loro per te. Ora la roccia si spiana e si asciuga, un cerchio perfetto di calcare. La terza danza è semplice, ormai le tue membra sono completamente guidate dagli Originali. Il taglio sulla gamba destra è come un suono che si sente da sott'acqua, stai perdendo il contatto con la realtà e questo ti rende contento. La quarta e la quinta danza si fondono nella tua memoria confusa, non ricordi quale sia avvenuta prima, non ricordi se sei appena nato oppure se sei appena morto. Come ti chiami? Non esiste più il tempo per te, c'è solo il presente e le persone che amavi sono uno sfocato miscuglio di emozione allo stato puro. Senti, e sentire ti basta. La roccia si illumina, prima nel contorno, poi un occhio al centro. L'ultimo taglio, che scava i tuoi occhi dalle orbite, lo percepisci solo perché diventi cieco. Senti il rumore della roccia che si muove e ti accoglie in un finale e caldo abbraccio che termina ogni tuo dolore. Sei libero dal tempo, libero dal bene e dal male, libero dalla percezione, libero dalla tua infermità umana. Sei Natura, sei come gli Originali, sei uno di Loro.
+
+~ Nonzo Ohnoza Tanista, "Racconti della buonanotte", 1978.
+
+l'inizio è all’imperfetto, poi diventa presente 
+so, non posso? Non torna tant oo, boh risostituisco alloora ok lascia in presentte no non capivo se era un errore o licenza poetica no comunque l'idea della poesia futurista fa schifo ah prova un'altro tipo, idk non viene bene scrivo solo un manifesto e io che poesia analizz? Boh fair
+k bello comunque grazie
+finito^ ok| rileggi e dimmi come ti sembra 
+
+Fra li manteniamo i credits? sisi 
+
+## ANAL-ISI DEL PRECEDENTE TESTO
+
+Nei "Racconti della buonanotte", N. O. Tanista cerca di scrivere delle brevi storie per bambini, da raccontare appunto, prima che questi dormano. Tuttavia Mr. Tanista fallisce brutalmente a causa del suo forte stile schizofrenico e satanista, che non viene apprezzato dagli editori e dai genitori (seppur molto apprezzato dai bambini). Il testo è scritto in uno stile in seconda persona, forse perché l'autore si sentiva solo, forse perché la terza persona era occupata. Nella parte iniziale viene descritto un bosco, forse chiaramente simbolo dell'ontogenesi o della metalepsi aporetica dell'autore (giustamente). L'epifenomeno del ricordo della famiglia porta ad un ipóstasi che conduce però ad un distacco dei primi due temi, a favore degli ultimi, forse dei terzi (nessun critico è a favore del riconoscimento dei quarti temi). L'anacronismo del fattore magico in un ambiente come gli anni 70' del 900' porta ad una deissi, estremamente deludente. L'esempio del muschio e del piccolo prato, che sembrano imporre una pausa nel racconto, vengono distrutte dall'inizio della danza rituale. Il sangue, chiaro (e unico, ovviamente) diallele, non permette di pensare ad altro senonchè perciò tuttavia (!). L'inessenzialità (senza fonte). Nella fase finale il noumeno viene raggiunto tramite il rifiuto del fenomeno, come quando chiudi gli occhi e fai finta che il fautore dell'atto orale a tuo favore sia una femmina e non il tuo amico che ha bisogno di 20 euro. Possiamo trovare un parallelismo con lo stile di Billy Mor, dato che entrambi gli autori erano soliti fare uso di sostanze stupefacenti, fra cui la Coop Cola, che probabilmente ha ispirato Don Tanista nei suoi testi. Tuttavia non è confermato che anche Capitan Tanista fosse un grande fan dei cavalli.
+
+~ Rou Zo, "Grandi opere Romantiche del passato, da Billy Mor a Sior Tanista", 2075
+
+## ANAL-ISI DELLA PRECEDENTE ANAL-ISI DEL PRECEDENTE TESTO
+
+Beh, che dire. L'analisi, come già un qualunque umano superata la fase prescolare potrà capire, è superficiale, rozza, priva di senso. Mi chiedo se questo Ronzu, Rou Zot o come diavolo si chiama abbia almeno la quinta elementare, poiché è inaccettabile che esponenti della feccia più orrida siano in grado di pubblicare le loro inutili opinioni (Per quanto mi riguarda dovrebbero perdere la cittadinanza). Lodare Mastro Tanista è, per me, equivalente ad apprezzare la gambizzazione. L'analisi si apre con una contraddizione, poiché Ronzu prima definisce schizofrenico quello scemo dell'autore e poi lo loda; che sia Ronzu in persona satanista? Banda di stolti che date visibilità al male, perché leggete questi saggi tutt'altro che saggi? Forse siete stupidi e Gesù non vi darà mai un posto in Paradiso, poiché non è certamente morto per permettere a quell’ingrato di scrivere le Novelle del buongiorno o come diavolo si chiamano. Superato l’odio per Ronzu (Che purtroppo è nato storto, pecà) la mia invettiva è rivolta soprattutto a quel manigoldo di Tanista, colpevole di aver indotto le persone alla perdizione. Non a caso, Tanista è morto e io no (Skill issue, come diciamo noi giovani). Ronzu dice che solo i bambini apprezzarono le storie ma questo è, indubbiamente, il falso poiché semplicemente non è vero. La mia argomentazione è che, beh, non è vero perché a mio figlio Bob II non piacciono le sue opere (Infatti non le ha mai mangiate). Poi, ovvio che se i genitori modificano le Novelle del buongiorno per renderle adatte ai pargoli poi queste piacciono, ma sarebbe come mostrare il corto dei Lumière sul treno con la sola differenza che non è un film ma una fottuta foto. Ronzu usa un sacco di termini incomprensibili che perfino io non riesco a capire (e io sono intelligente), quindi mi farebbe piacere un giorno incontrarlo per parlare dell'analisi e per, se rimane tempo, picchiarlo. Non so nemmeno se Ronzu sappia picchiare o se abbia almeno le mani, considerando le sue scarse doti nella scrittura. Volgare, inoltre, la similitudine con un atto orale. Mi chiedo come un uomo così spregevole possa paragonare una poesia (anche se brutta in culo) a un atto così osceno e che nostro Signore Gesù Cristo apprezzerebbe ben poco. Ronzu ha avuto meno fama di me perché, in mia opinione, fa schifo (non ricordo se l'avevo già detto). L'analista (da intendersi come colui che fa l’analisi) cita perfino Silly Bor, Billy Bob o come diavolo si chiama, dimostrando di conoscere anche altri autori oltre se stesso. L'analisi si conclude con un errore (“Tanista non era fan dei cavalli”) poiché, evidentemente, quel farabutto di Ronzu non sa che Tanista faceva equitazione (forse solo per essere vicino alle stalle, di cui sbranava ogni notte il contenuto in nome di Satana). Concludo il tutto sponsorizzando il mio libro in uscita dopo questo (compratelo o perdete la cittadinanza, a voi la scelta). Nel nuovo testo analizzerò i saggi medici dell'autrice Rita Levi Montalcombat (famosa per aver dato il nome al famoso videogame RL Mortal Kombat o solo Mortal Kombat). 
+
+~ Ming-Ki on, Analisi di analisi di colleghi che dovrebbero essere monchi, 2078
+
+## SULL’AUTORE, COACH TANISTA
+
+Sua maestà Tanista nasce nel 1928 nelle isole che ora sono le Mauritius. Tuttavia si trasferisce immediatamente in Italia, per volere di suo padre. Avendo pochi mesi ed essendo da solo viene accolto da un orfanotrofio cristiano, cosa che segnerà profondamente la sua opera letteraria. Infatti gli verrà servito da mangiare cavolo rosso, pietanza che non gli è mai piaciuta. Già nel 1934, all'età di soli 6 anni, scrive il suo primo testo di poesia ermetica, che per la sua brevità possiamo trascrivere qui per intero: "A me il cavollo roso fa scifo!!". Questo viene brutalmente criticato dal critico Ming-Ki On, che scriverà a riguardo: "La grammatica è pessima e il cavolo rosso non è poi così male". Grazie al vicino contatto con la chiesa, Mr. T svilupperà prima della maggiore età la sua passione satanista e completerà la sua formazione una volta raggiunti i 14 anni nel 1942. Infatti i ragazzi venivano lasciati a sé stessi a quell'età: Tanny decide di aspettare la fine della guerra ma per sbaglio diventa partigiano. Nell'oasi comunista decide di passare il tempo scrivendo e nel 1947, terminata la guerra, pubblica il suo primo lavoro: "Non serve essere gay per lodare Satana". Questo testo viene lodato da i suoi contemporanei comunisti, specialmente per le ricette di bambino arrosto. Nei circoli letterari (e non solo letterari), nel 1954 conosce Mr. O'lilby, che lo introduce alla figura di Billy Mor e all'uso di Coop Cola. La combinazione di stupefacenti e Satana lo accompagnerà per tutta la vita da quel momento in poi. Da non confondere il suo stile di vita con il mondo del rock, guidato anch'esso da stupefacenti e Satana. Pubblicherà altri lavori più vicini allo stile di O'lilby, una serie di sonetti nella raccolta: "Raccolta di sonetti" (1962), tutti in stile prettamente romantico. I sonetti avranno discreto successo, ma all'età di 54 anni, nel 1978, Cavalier Tanista avrà speso tutti i suoi soldi in cocaina e dovrà pubblicare qualcosa per non finire in una casa ATER. Pubblica "Racconti della buonanotte", che tuttavia non ha abbastanza successo e il senzatetto Tanista finisce in completa povertà. Muore nel 1984, dichiarato morto dato che il suo corpo giaceva a terra senza vita. Dalle varie autopsie non è stato possibile trovare nessuna causa del decesso, secondo il dottor Neck Rofilus "Nonzo è sano come un pesce, solo che è morto".
+
+Tanto va la gatta al lardo 
+che il lardo va alla gatta
+e l'abisso guarda dentro di te
+
+Top 10 papa
+10 Simone Albrigi in arte Sio
+9 laa nonna d'itagia
+8 Il nonno d'Italia
+7 Il padre d'Italia
+6 La madre d'Italia
+5 I Fratelli d'Italia
+4 Silvio Berlusconi (papa Italia int II)
+3 [REDATTO] 
+2 Leone XIV
+1 Francesco I
+
+Ma papa Sisto VI? 
+Menzione onorevole per i Papi Goku super sayan I, Goku super sayan II, Goku super sayan III…
+
+# POESIA FUTURISTA: UNA MATTINA AL PARCO
+
+ZAAKR! ZAAKR! GRRRTCH!
+BLINK–BLINK–PLOP!
+WAAAA! KZZZT! TCHAK!
+RRR-RRR–VRAAMM–SKAA!
+
+CLIK-KLAK–CLONK!
+ZRRRUP–ZRRRUP–ZIIIIP!
+GRROWWLLL–MEEEP–CHAKK!
+BIP–BOP–BZZZT–POP!
+
+RRRAA! RRRAA! RRRAA!
+MEWWWRRR–TCHTCH–BLIP!
+BRRRRR! GRR-GRR-GRR!
+CLACK–CLACK–CLACK–CLACK!
+
+ZZZTT–ZTTT–ZTTTT!
+BLOOP! BLOOP! BLOOP!
+SSSSKRKRKRKRRRR!
+CHIK–CHAK–CHONK!
+
+BLAAARGH!
+MEEP-MEEP–VROOOM!
+ZNNN–KRAK–BZZZP!
+GROOHHH… GROOHHH…
+
+KRICK–KRICK–BOOM!
+CLICK–SPIT–WREEE!
+PING! PANG! PUFF!
+
+SNAP! ZWOP!
+FRAAAK!
+SSSssss…
+CHOMP-CHOMP-KZZZK!
+
+ZAP!
+ZAP!
+ZAAAP!
+BZZZZZZZZZZT!!!
+
+…GRRRRR…
+…ZAAKR…
+…bip. bip. bip.
+
+L’autore, esponente del cosiddetto futurismo 2, scrive questa fondamentale opera esclusivamente onomatopeica per raccontare i disagi e le storie intrecciate di numerose persone, tutte unite in un unico posto: un parco. Qui ogni suono assume un significato simbolico. 
+
+## ANAL-ISI DEL PRECEDENTE TESTO
+
+Ciatti Pitì scrive la poesia nell’ormai lontano 2084, fortemente influenzato da eventi come il bombardamento della città italiana di Trieste per mano dei briganti saracyborg (saraceni cyborg) e la quasi conclusione del ponte sullo stretto di Messina. In questo turbinio di situazioni sconvolgenti, l'autore cerca la pace in un idilliaco, utopico e immaginario parco, che diviene luogo e filo conduttore di ogni sua opera. Il futurismo 2, strano a dirsi, ma predilige valori opposti rispetto a quelli del movimento originale: di fronte a una società frenetica, i futuristi 2 preferiscono il relax alla velocità, la catalessi al movimento. Per tale motivo, non è strano vedere autori in sedia a rotelle: questa non serve per motivi fisici e disabilità, ma diventa simbolo della lenta rivoluzione che i poeti vogliono diffondere.
+Ora passiamo all'analisi della narrazione che fa da fondamenta alla profonda poesia di Ciatti Pitì. Tutto nasce da una passeggiata; Ciatti, insieme agli altri futuristi 2, soleva passeggiare in un parco chiamato “Parco Inson”. In questo posto il poeta vede storie riassunte in espressioni facciali e semplici gesti, si commuove nello scoprire la gioia in semplici dettagli. In un saggio del 2082 Ciatti scrive d’essersi messo a piangere guardando un uccello morente, elemento che diviene ispirazione di molti componimenti; per questo, “Una mattina al parco” si apre con suoni riconducibili al gracchiare di un rapace. Il raddoppio delle vocali nei due “Zaakr” esprime drammaticità e porta a una profonda riflessione sulla vita, sul tempo e sull’essenza delle cose: gli uccelli non fanno “cip”? La risposta è no, e Ciatti ci spiega che perfino il canto degli uccelli è una menzogna. Quella sinfonia non è nient'altro che finzione, un suono dato per scontato ma che non esiste poiché nemmeno gli uccelli sono felici: le loro sono stridenti urla, moribonde ingiurie. Procedendo nell'analisi della poesia, si assiste al sapiente variare di suoni talvolta carichi di simbolismo e talvolta ricchi di musicalità; si tratta di un virtuoso geroglifico stilistico chiamato 牛屎 (Solo i cinesi capiranno). Il critico cinese Ming-Ki On (evidentemente immortale, ma d'altronde si sa che gli asiatici sono duri a morire) spiega che, con il termine 牛屎, s’intende “L'alternarsi di frasi un po’ a cazzo ma che suonano bene e di frasi che suonano a cazzo ma comunque brutte”. Ming-Ki On non era certo conosciuto per la sua bontà d'animo, ma le sue aspre critiche ci danno una visione dell'arte dissacrante e dadaista. Nella poesia di Ciatti si giunge a un verso cardine: “GRROWWLLL–MEEEP–CHAKK!”
+Questo verso (naturalmente studiato per mesi, se non anni) simula in modo perfetto il rumore di una foglia che cade al suolo non prima di aver combattuto per la sopravvivenza attaccata timidamente a un ramo. Ciatti consiglia nei suoi saggi di provare ad ascoltare questo strano suono al parco e di tentare di conversare con le foglie (Non a caso il poeta ha passato i suoi ultimi anni in un ospedale psichiatrico). Tornano poi, nei versi seguenti, richiami agli uccelli e alla drammaticità delle loro urla. Si procede con una progressiva aggressività nei suoni descritti; Ciatti dà vita a un suo mondo ideale seguendo passaggi ben precisi, e il primo è naturalmente quello della distruzione. La graduale follia iraconda dei versi divien placida tranquillità e l'apice è raggiunto dall'ultimo verso scritto volutamente in minuscolo: i tre bip oramai divenuti parte del linguaggio popolare, divenuti detto, divenuti modo per esprimere la spensieratezza (Gli anziani poeti del 2025 direbbero chill, ma gli avanguardisti del 2080 dicono bip bip bip). Ciatti Pitì ci affascina ancora oggi per la sua enigmatica poetica che mescola il malato al sano; che unisce l’irrazionale di Billy Mor al razionale illuminista e che racconta trame secolari con il solo ausilio di rumori. 
+
+Se provate ad avvicinare una foglia all'orecchio vi dirà che Ciatti e la sua scricchiolante sedia a rotelle stanno venendo per darvi la buonanotte. 
+
+Oggi, noi amatori dell'arte della scrittura, non possiamo far altro che amare un complesso movimento come quello del futurismo 2 di Ciatti Pitì. 
+
+~ Flavio Patapim, “Quando alla velocità si predilige la disabilità”, 2112.
+
+## VITA DEL VATE CIATTI                      
+
+Ciatti Pitì nasce, o meglio, viene rimontato, nel 2056, dopo essere smontato appena nato nel 2046. Infatti i genitori preferivano prendersela comoda e finire di pagare il mutuo prima di occuparsi di lui. Fin da bambino dimostra di essere un bambino, ma solo fino all'adolescenza, dove dimostra la sua adolescenza. Quando raggiunge la sua età adulta viene visto come un maggiorenne, date le sue abilità da cittadino adulto, come votare. La sua vita cambia quando entra in contatto per la prima volta, nel 2080, con una sedia a rotelle. Questa, sopravvissuta al bombardamento di Trieste, vuole diventare subito sua amica ma Ciatti la rifuta. Solo quando il ponte sullo stretto di Messina sta per essere completato Ciatti apre gli occhi e capisce la sua strada: vuole diventare esponente del futurismo 2. Con grande impegno e quantità di denaro si fa asportare una parte dell'area di Wernicke, generando nel suo cervello un'afasia tale da non poter produrre altro che onomatopee. La scelta, malvista dai genitori, lo fa espellere dalla facoltà di AI-dizione-training (lavoro molto in voga nel momento, consisteva nel ripetere le stesse parole per ore in modo da creare nuove voci per le AI). Con un forte "Vroom" Mr. Pitì dirige la sua sedia a rotelle (con cui intanto si era fidanzato), verso la casa editrice e nel 2082 pubblica il suo primo lavoro "Saggio sugli animali organici che vivono". Dato che poteva solo produrre onomatopee, il lavoro come scrittore futurista 2 procede a gonfie vele, pare che si registrasse in lunghe sessioni di gaming su Dark Souls (giochi antichi di cui era appassionato) e trascrivesse il risultato. Risultano moltissime poesie, fra cui ricordiamo "Una mattinata al parco" (2084), "Un pic-nic al parco" (2084), "Quella volta in cui la mia sedia a rotelle si è rotta e sono rimasto tutta la notte al parco" (2084), "Il dolce ozio" (2086), "Ho sposato la mia dolce sedia a rotelle" (2087), "La rivoluzione industriale e le sue conseguenze" (2089). Tuttavia la sua vita non durò a lungo, infatti, dopo un ricovero in un ospedale psichiatrico per la sua ossessione nel voler parlare con alcuni vegetali, nel 2092 muore senza spiegazioni.
+
+# VITA DEL CRITICO NONCHÉ POETA MING-KI ON
+
+Ming-Ki On nasce a Wuhan in data sconosciuta (si presume circa nel 1800) da una coppia di genitori cinesi gay. Il primo padre, Song-Napu Lethan, grande appassionato di calcio (sport che pare esistesse già prima del 1800), lo nomina Mirko Maradona in onore di un famoso giocatore di pallone del tempo (antenato di del più famoso calciatore contemporaneo: Cristiano Ronaldo). Il secondo padre, sicuramente meno pazzo del primo, fa cambiare il nome al figlio in qualcosa di più sobrio: il pargolo diventa così Ming-Ki On. Il giovane si appassiona sin dalla tenera età all'arte dell’insulto, arrivando perfino a distruggere i lavoretti dei suoi compagni d'asilo in quanto “infantili”. Ming-Ki On, infatti, è solito preparare per la famiglia cartoncini con poesie e storie riguardanti suicidi e vendette, cosa che preoccupa maestri e compagni di scuola, che preferiscono invece cose un po’ meno serie. Il bambino, un giorno, cercando di replicare una scena letta in un libro proibito messo all'indice nel medioevo e riscoperto in uno scavo fatto da lui stesso, uccide per errore entrambi i genitori e incendia il vicinato. Distrutto da questa tragedia, alla veneranda età di quattordici anni (1814) parte per un viaggio alla ricerca del senso della vita. Durante il viaggio si converte al Cristianesimo; questo evento accade subito dopo l'incontro con un prete ceco in un locale, il quale gli dice:
+“Bratr, Ježíš je skvělý muž, věřte mi.”
+Poiché Ming-Ki On è cinese, di quella frase non capisce granché; continua però il suo viaggio con l'amore per Gesù nel cuore. Dopo mille peripezie, raggiunge la cima dell’Everest e incontra un monaco in fiamme che gli profetizza la distruzione della Terra e gli concede l'immortalità. Ming-Ki On, a causa della sua insaziabile curiosità, domanda all'uomo anche il segreto della vita, ma questi risponde dicendo:
+“Se te lo dico poi che segreto è?” 
+Il giovane cinese ormai maggiorenne torna in Cina confuso, stanco e determinato nello smettere di far uso di coop cola. Scrive finalmente un primo saggio, chiamato Il monaco in fiamme (1826), nel quale racconta il suo lungo viaggio. Il tema dell'uomo in fiamme diventa colonna portante della sua poetica e influenza autori futuri come il romantico Billy Mor, che parla di una creatura di fuoco nella sua più famosa opera, The horse is here (1867). Dopo aver raggiunto i trent’anni nel 1830, abbandona nuovamente la Cina per viaggiare per il mondo; dopo aver passato un glorioso anno a Prato (città piena di cinesi, tutti suoi fan) si dirige presso la Norvegia. Nella fredda regione fa la conoscenza di un uomo chiamato John Mor, artista circense con cui beve svariate birre. Abbandona quel freddo mondo nel 1833 e scrive, in onore dell'amico norvegese, il testo Il circo di Longyearbyen (1834). Dopo esser divenuto quarantenne, si accorge di essere un inutile cialtrone e di aver scritto solo due opere; parte così per il suo terzo lungo viaggio della durata di vent’anni. Spende un sacco di soldi per il suo pellegrinaggio ma non riesce comunque a scrivere niente; tornato in cina nel 1854, compra (o meglio, minaccia) un ghost writer e lo obbliga a scrivere cento poesie. Queste opere, forse per la scarsa bravura dello scrittore fantasma o forse per la fretta impostagli, vengono accolte male dalla critica. Ming-Ki On, sconvolto, decide di diventare allora il più cattivo critico di poesie della storia facendo ciò che gli riesce meglio: insultare senza dare spiegazioni. Il suo ghost writer e i critici che lo avevano criticato spariscono misteriosamente e, nel 1858, esce Lettera d’odio I, il primo libro di una trilogia nella quale l'autore insulta pubblicamente un sacco di gente. I colti letterati accolgono bene l'opera (chissà come mai) e Ming-Ki On torna a essere amatissimo. Dopo aver obbligato il sindaco di Prato a erigere una statua in suo onore, l’autore cinese crea un suo stato chiamato “Paese dei geni” di cui è l'unico abitante, in quanto per ottenere la cittadinanza era necessario avere almeno 5000 di QI (nonostante non ci siano informazioni riguardo al QI dell'autore). Nel 1870, Ming-Ki On, dopo aver scritto un centinaio di critiche, finge la sua morte annoiato. Torna poco dopo fingendosi resuscitato e spacciandosi per il messia, fondando un nuovo culto basato sulla sua persona (il cosiddetto “Mingkionismo”). 
+Nel 1875 scopre le mediocri opere di Billy Mor, riconoscendo l'autore come figlio del suo amico norvegese John Mor. Decide di incontrare il poeta romantico per sfidarlo a una battaglia rap epica (cosa che pare facesse con ogni singola persona che gli stava antipatica). Nel 1900 compie cent'anni e, morto Billy Mor, lo insulta pesantemente in un saggio. 
+Ming-Ki On si accorge di essere ancora vivo e inizia a credere alla storia del monaco in fiamme riguardo alla sua presunta immortalità. Si prende una pausa, si trasferisce in Germania (dove pare abitasse un suo caro amico, tale Adolf Hitler) e riprende la sua vita da letterato nel 1942. In quest'anno si iscrive a un circolo seitanista (amanti del seitan) ma, a causa della dislessia, si ritrova tra poeti satanisti. Qui conosce un autore, Mastro Tanista, di soli quattordici anni. Ovviamente, lo insulta in un saggio e lo sfida a una battaglia rap epica. La giuria, composta da altri satanisti e dal famoso attore Anuel Maski (che si trovava lì per caso), decreta la vittoria del Magno Tanista, che vince come premio il titolo di Presidente del circolo Satanista di Dusseldorf. Il poeta Tanista diventa però causalmente partigiano e viene inglobato nell'oasi comunista. Ming-Ki On, felicissimo della partenza di Tanista (poiché stufo di sentire le sue noiose storie sul cavolo rosso), organizza una festa; le danze sono però interrotte da un attentato fatto da un gruppo di terroristi di Prato che decidono di prendere Ming-Ki On come ostaggio. Il critico cinese è sconvolto dal sapere che Prato, città da lui amata, gli era nemica: viene buttato in una prigione in Toscana con l’accusa di alto tradimento. Non capendoci nulla, Ming-Ki On chiede aiuto a Gesù e, dopo aver bevuto una coop cola (che si portava sempre dietro per le situazioni estreme) lo vede in sogno. Gesù, con forte accento milanese, gli dice di avere fede (Ming cita: "Abbi fede, figa! Bisogna fatturare, figa!"). Ming-Ki On decide allora di far amicizia con una compagna di prigione dal nome di Federica (infatti aveva mal interpretato il messaggio del messia) e di organizzare una fuga. Mentre prepara un piano viene salvato da un gruppo di manifestanti estremi Mingkionisti (il culto da lui creato), venuti apposta per salvarlo. Sconvolto dall’accaduto, si rifugia in Cina e scrive molti libri, tra cui: Odio la retorica spicciola di Mr. O’lilby (1960), Lettera d’odio II (1962), Lettera d’odio III (1964). Chiede inoltre scusa a tutti coloro che attendevano con entusiasmo la conclusione della trilogia Lettera d’odio uscita cento anni dopo rispetto al primo libro. Purtroppo, gli accaniti lettori che accolsero felici il primo numero sono morti e Ming-Ki On si deprime. Nel ventennio tra il 1970 e il 1990 fonda un gruppo rock che fa cover dei Cugini di Campagna e continua instancabile nelle sue feroci critiche. Negli anni 2000 si getta nel mondo del cantautorato solista pubblicando il suo primo album, dal nome di Lettera d’odio messa in musica (2005). L'arrivo di internet entusiasma il letterato che, tra il 2010 e il 2050, si finge nuovamente morto solo per poter rimanere in casa a giocare ai videogiochi e a guardare video su youtube. Inoltre, nel 2020, mentre è a Wuhan fa esplodere per errore il CoronaVirus. Nel 2052 pubblica il libro Non sono morto, ho solo platinato Elden Ring e annuncia nuovamente il suo ritorno nel mondo della scrittura. Nessuno lo calcola, poiché nessuno nel 2052 legge più i libri; pubblica dunque un video dal titolo Questo video non lo volevo fare (2056). I suoi libri diventano allora video: peccato che insultare sul web è la norma, e dunque il suo modus operandi non è più originale. Riprende il volo solo iniziando a mettere a fianco ai suoi video anche dei gameplay di Subway Surfer e degli spezzoni dei Griffin. Nel 2075 il critico Rou Zo loda un brano tratto dalle Storie della buonanotte (1978) del leader Tanista in una sua analisi; Ming-Ki On, ricordandosi del suo acerrimo nemico Padre Tanista, decide di pubblicare un'analisi dell’analisi di Rou Zo e di prendersela con il critico, che chiama goliardicamente Ronzu storpiandone il nome. Esce dunque Analisi di analisi di colleghi che dovrebbero essere monchi (2078); l’opera fa scalpore e porta a un importante dissing tra Rou Zo e Ming-Ki On, che si conclude (guarda un po’) con una battaglia rap epica giudicata da Anuel Maski (battaglia avvenuta nel 2080). La battaglia non ha un vincitore poiché è interrotta dall'attacco dei saracyborg (saraceni cyborg); Rou Zo scappa in Argentina insieme a un sacco di SS reduci della terza guerra mondiale (2028) e Ming-Ki On si arruola sperando di vivere abbastanza a lungo da vedere il ponte sullo stretto di Messina concluso. Purtroppo i bombardamenti saraceni distruggono il ponte proprio pochi minuti prima del suo ufficiale completamento; Ming-Ki On, triste, finge la sua morte per la terza volta. Torna tra gli altri suoi compagni scrittori solo dopo aver scoperto l'esistenza del futurismo 2; per essere accettato, si frattura le gambe per avere una sedia a rotelle, scoprendo però che nessun poeta del movimento è in realtà disabile. Si fa allora sostituire le gambe con delle protesi robotiche in grado di farlo volare. Pubblica numerose opere e partecipa a numerose guerre venendo mutilato e diventando sempre più costituito da chip e parti robotiche. Per preservare la sua mente costruiscono un’intelligenza artificiale basata sul suo cervello; Ming-Ki On, divenuto una specie di Iron Man, diventa un'arma del governo e si fa inserire in una bomba potentissima che, per errore, esplode prima del previsto distruggendo il pianeta Terra. Ming-Ki On, a causa della sua immortalità, vaga ora nello spazio sperando che tutto ricominci mentre diviene nient'altro che un'entità amorfa. 
+
+~ Ming-Ki On, La mia autobiografia assolutamente vera, data sconosciuta
+
+## TRASCRIZIONE DEL VIDEO DI ANUEL MASKI "BATTAGLIA RAP EPICA! ROU ZO VS. MING-KI ON"
+
+Un saluto a tutti! Io sono Anuel Maski e vi do il benvenuto a una nuova sfida delle BATTAGLIE RAP EPICHE!
+Oggi si sfideranno Rou Zo CONTRO Ming-Ki On! COMINCIA LA SFIDA!
+
+Ming-Ki On:
+
+Hey Ronzu, 
+Sei uno stronzu! 
+Ti renderò la vita dura
+Non mangi la verdura
+Ronzu tu sei rozzo 
+Ti butterò in un pozzo
+Sono meglio mangio aglio 
+stai attento che ti taglio
+
+Rou Zo:
+
+Ah sì mangi aglio?
+mangi anche merda se non sbaglio
+Non sai neanche dire il mio nome
+avrai al dipiù la terza elementare.
+Sai cosa vuol dire ecumenome?
+No? Fai proprio cagare.
+Ti atteggi da professorone,
+ma in fondo sei un minchione.
+
+Ming-Ki On:
+
+Ora tu mi spieghi 
+Che vuol dire ecumenome 
+Prima che ti pieghi 
+O ti schiacci come un bubbone!
+Non so il tuo nome 
+Non è degno di rilevanza 
+Sei un mascalzone 
+Noto sol per la sua panza
+
+Rou Zo:
+
+Omo de panza omo de sostanza
+ma che ne sai tu dei sacri proverbi
+a malapena conosci tre verbi.
+Sei un ignorante, spiegarti qualcosa
+è utile come stirarsi le mutande.
+Io sono pieno di premi, amato, rinomato.
+Tu pieno di odio, anche tuo figlio ti ha rifiutato.
+
+Ming-Ki On:
+
+Solo perché Bob II mi ha abbandonato
+Non significa che mi abbia rifiutato
+Magari voleva solo cambiare, 
+Alle mie spinacine ha preferito la carne di maiale… 
+Ma cosa vuoi tu, barbaro!
+Belva, che ti chiudano nel tartaro!
+Non hai figli e la tua donna,
+ha due palle sotto la gonna!
+Citando Ronzu, sicuro che sia femmina
+e non un amico a cui 20 euro servono?
+
+Rou Zo:
+
+Ti sminuisci citandomi,
+i tuoi insulti sono poco credibili.
+Insulti il mio ragazzo perchè è femboy
+ma erano gay i padri tuoi.
+Riesci a scrivere lettere d'odio
+ma hai mai fatto qualcosa di utile?
+Vieni qua vicino a me che ti rendo
+il mio odio tangibile.
+
+Ming-Ki On:
+
+I miei erano gay ma poi son bruciati
+Gesù evidentemente non li voleva animati
+Le mie lettere d'odio sono una gran trilogia
+Pensa che… 
+
+Anuel Maski: 
+
+Stai zitto. Chi ha vinto? Rou Zo o Coso? Votate nei commenti! Solo io vedo una roba in cielo? Porca puttana ma sono i saracyborg quelli? AAAH DIO MIO AIUTOOO AAAAAAH BRUCIAAA AIUTOOO BRUCIAAAA 
+
+Rou Zo:
+
+Scemi scappo in Argentina a creare un calciatore nazista! (???)
+
+Ming-Ki On:
+
+Maledetti Saracyborg… 
+
+CONTINUA… 
+
+SCENA POST CREDITS:
+Anuel Maski: 
+
+Sono un AI! 
+
+FINE VIDEO
+
+Ora dobbiamo fare il romanticismo 2 e io voglio scrivere una roba che sarà il finale della roba con quel che resta di Ming Ki On nello spazio 
+
+Che ne pensi della biografia?
+Ma se l'autore di questa pergamena-raccolta-zibaldone fosse proprio Ming Ki On? No l'autore tipo quell'altra roba là, All Torronis Ok
+Vado a bere del succo
+
+# SONETTO ERMETICO N4 SUL SUCCO
+Non è succo, è sangue,
+sul serio, non ho molto
+altro da dire.
+
+~ Nonzo Ohnoza Tanista, "Raccolta di sonetti", 1962
+
+## SONETTO N7
+
+Mi hanno detto,
+o meglio ha detto
+il signor
+O'
+
+Bilby,
+di
+fare
+sonetti
+
+Ma sono al settimo e
+non so
+come si fa.
+
+Essere satanista
+era più
+facile.
+
+~ Nonzo Ohnoza Tanista, "Raccolta di sonetti", 1962
+
+## SONETTO N8
+
+Grazie per i feedback guys
+ci sto prendendo la mano
+immaginate una rima con guys
+e qua una con mano.
+
+Ho visto peró nelle risposte
+un tipo un po' strano
+di nome fa Ming-Ki, e credo
+sia un ciccione sul divano.
+Non fa altro che insultarmi
+ed è molto fastidioso
+per favore On, basta.
+
+Fino a che mi dici errori di grammatica ok ma se poi vai a scrivere tutto il mio indirizzo per esteso, il mio Ip, dove vivono i miei amici, il nome di tutti i miei parenti, il numero di telefono di tutti coloro che mi stanno attorno. Zio, come dicono i futuristi, bip bip bip…
+
+~ Nonzo Ohnoza Tanista, "Raccolta di sonetti", 1962
+
+## SONETTO ERMETICO N1
+
+test test prova
+
+~ Nonzo Ohnoza Tanista, "Raccolta di sonetti", 1962
+
+## SONETTO SENZA NUMERO
+
+Ho scoperto ora che scrivo l'ultimo sonetto
+che non serviva per forza mettere
+un numero ogni volta
+perdonatemi, prossima opera sarà meglio.
+
+Spero che questa raccolta vi sia piaciuta
+in caso lasciate like e campanellina
+anche se non so cosa voglia dire
+un Originale me l'ha detto in sogno.
+
+Viva il satanismo
+Viva la patria
+Viva la libertà
+
+Scommetto che farò un'opera
+cento volte migliore, e non
+scomparirò per anni inspiegabilmente.
+
+~ Nonzo Ohnoza Tanista, "Raccolta di sonetti", 1962
+
+## ANAL-ISI DEL SONETTO ERMETICO N1
+
+Ho voglia di piangere: così inizia la mia analisi. Il testo ha risvegliato in me il ricordo di mio padre, ucciso nella terza guerra mondiale, che ridendo mi faceva l’aeroplanino per farmi mangiare. Faceva ridere perché diceva “br br! È arrivato l’aeroplanino!” ma aveva la R moscia, quindi suonava “b b! è aivato l’aeoplanino!”
+Oddio, scusate! È irrilevante, mi sto dilungando troppo. Tra l’altro mi dava da mangiare sempre il formaggio, quel bastardo, non sapendo fossi intollerante al lattosio; avevo cinque anni, non lo sapevo nemmeno io in realtà. Sempre meglio della mia allergia al polline che non vuol andar via (magari perché non è allergia al polline…) anche se ormai di polline non ce n'è proprio più. Basta, qualcuno mi fermi! Parliamo della poesia, i ricordi devono rimanere nel passato. Il sonetto ermetico di Nonzo Ohnoza Tanista… Che nome buffo chissà se l’ho pronunciato bene… Dicevo, Nonzo Ohnoza Tanista scrive questo sonetto con sole tre parole. Per la sua brevità lo posso riportare: test, test, prova.
+No, forse le virgole non c'erano. test test prova. C'era il punto finale? Non ricordo, ora riguardo. 
+No, non c'era il punto finale; dunque test test prova. Partiamo dall’attenta analisi delle parole usate: test e prova. 
+Test potrebbe provenire dal celtico testium, dal latino o forse, chi lo sa, dal dialetto bresciano. Le ipotesi sull’etimologia sono molteplici. C'è chi pensa si tratti di un acronimo per indicare Terrificanti Esami Senza Testicoli o forse per qualcosa di meno raccapriciante, come Tante Estati Stanno Tornando (?). Un’altra ipotesi ci porta direttamente a Roma, o forse era in Grecia; si narra, infatti, la storia dell’imperatore Glaudius Carlus, nato senza un testicolo. Fonti attendibili, infatti, spiegano che i romani erano soliti nominare le loro gonadi, chiamando quella sinistra “test” e quella destra “iculus”. Poiché a Carlus mancava proprio il testicolo destro, gli rimaneva solo quella con il nome di test. Per capire se la sua situazione era pericolosa o no, sull’unico testicolo rimasto erano fatti numerosi esami: da qui, la parola test! Buffo, non è vero? Mio nonno mi raccontava sempre questa storia dopo aver bevuto sei bicchieri di rum e aver picchiato sua moglie, come ogni bravo uomo reduce di guerra soleva fare. Sapete, è brutto che questo maschilismo non solo esista ancora ma si amplifichi progressivamente. Triste. Un autore che molto mi piace diceva tante cose, tra cui una sulla questione ma non ricordo. Secondo me sto sviluppando problemi di memoria… O forse non dovevo bere prima di mettermi a scrivere… Diamine, forse sto sviluppando problemi di memoria! Forse… Lasciamo perdere, è meglio. Test, forse, potrebbero derivare dalle tartarughe! Infatti, pare che oltre all’oracolo di Delfi, a Delfi si trovasse un altro indovino: un sostituto, una testuggine chiamata Ruggine che esaminava i presunti traditori e sputava sentenze. A me piacciono le tartarughe, però questa signora Ruggine mi avrebbe proprio spaventato… Comunque, non so se ho già spiegato, ma forse “test” deriva da testuggine. Non sono sicura, però mi piace più la storia del testicolo… Più goliardica, ilare. Chissà cosa Tanista ci avrebbe detto! Se solo non fosse morto. Che morte strana, per giunta! Io di quell’autostoppista (forse autopsista?) di Neck Rofilus mica mi fido tanto! Tutte quelle voci sui suoi rapporti con clienti… Brividini! Solo brividini! Io lo stimavo, Neck Rofilus… Avevo i poster in camera! Dov'ero rimasta? Ah, sì, etimologia di test. C'è chi pensa l’abbia creata un certo Teodoro, diretto a est; non sapendo dove fosse l'oriente, andava in giro chiedendo alle persone dove fosse l’est. Per mantenere l'anonimato, usava solo la sua iniziale. Perciò, non era strano vedere un uomo che vagava per i villaggi dicendo “T. Est?”
+Fa molto ridere, quasi quanto il mio amico Antonio che fa un'arte marziale cinese inutile! Torniamo all’etimologia della parola prova. In realtà non l'avevo mai iniziata, dunque iniziamo! Mio nonno diceva sempre questa frase, che ricordi… È morto anche lui, caduto da un burrone. Vi fa ridere la parola burrone? Sembra un grande burro! Mio nonno deve essersi fatto grandi risate pensando a questo mentre si sfracellava al suolo, proprio come il burro nella pasta! No, non lo so, non so la cucina: la pasta si sburra? Forse si dice Mantovana? No, forse mantecata… Che cazzo sto dicendo. Tanista mi fa uno strano effetto, tipo una celebrity crush. Una volta ho sacrificato un pesce per lui, anche una capra… Non parliamo di me e del mio amore segreto per Tanista. Raga comunque è capodanno quindi un minuto di silenzio per il Papa. No, il countdown… No aspettate: 10, 9, 8, 7, 6, 5, 4, 4… Ho perso il conto, ricominciamo… No finito come non detto buon anno! Quest’analisi fa schifo, comunque. Torniamo all’etimologia della parola prova: prova deriva dal sior Cassius Provas, nobile spartano che propose, in un competizione di tiro del pargolo storpio, di fare appunto un primo lancio con un sasso al posto del bambino per accertarsi che tutto funzioni. Nasce così la prova; gettando bambini nei dirupi, proprio come morì mio nonno, è nata una cosa essenziale! Figo, no? C'è anche chi ipotizza che prova derivi dal verbo provare, ma ciò è stupido nonché da imbecilli. Io faccio un coro: scemi, scemi, scemi, scemi! No, che maleducata sono. A volte mi faccio prendere la mano, sono un po’ bipolare. Ragazzi, sono veramente disattenta. Sento che sto per svenire e la poesia di Tanista (mmmmmh Tanista) mi ha fatto venire voglia di un succo. Cos'è la vita? La vita è forse succo? Melograno o barbabietola? Chi cazzo beve il succo di barbabietola? Siamo impazziti? Aiutatemi, non mi sento più la mano. Avete mai letto quel libro sul pesce di nome Marco che fece un gran castello? 
+
+~ Tania Ciarla, Disattente analisi per chi ha l’ADHD, 1980
+
+# DIO [REDATTO] NON TRASCRIVETE QUELLO CHE DICO COME POESIA
+
+Eh? Ok allora no non ho capito cos'era aa ok addirittura 2 ok questo mi sembra potrebbe essere il mio esame di ingegneria no ma non c'è l'esame di ingegneria. Maaa romanticismo 2 shdhfjksb (sottovoce) [REDATTO]. quale vuoi? crosta o centro? questo mi sembra crosta. Eh? Basta trascrivere porca miseria! io lo dico spesso porca miseria Eh OK dobbiamo attaccare l'elastico contro basta fare la voce grazie non so a un accenno No dopo quelle cose no aspetta dopo cose mi fate sentire non cade più no però sai cosa io ho voglia sto scrivendo io [REDATTO] sei bellissimo in realtà non si scrive ma con la jeey da quando in qua sei tipo questo sai scrivere non riesci neanche a leggere funziona il vocale YouTube cosa questo fiume è un fiume queste rocce sono rocce Quando c'è la prima facebook trova la signora anise uguale che sborsa che cosa c'è cosa sta scrivendo non so cosa scrivendo scrivi niente questo accogliente ma secondo te ce l'abbia già invece ti fidi sempre d'accordo [REDATTO] cos'è il ponte curta Guida arrivo tutti veniamo tutti a prenderti giuda ecco chiudere i meritati perché ho aperto il mio Wi-Fi
+
+~ Autore sconosciuto, Poesia dell’uomo pazzo, Data sconosciuta
+
+# LUNA 
+
+In questa poesia appartenente al movimento del Romanticismo 2, l'autrice Enona Centata narra i suoi più intimi pensieri riguardo alla nostra silenziosa accompagnatrice notturna. 
+
+Luna… Immobile, solitaria. 
+Guardandoti, a me mi vien da pensare che
+la mappatura geochimica dell'orbita, evidenzia una composizione della crosta lunare prevalentemente anortositica.
+
+Luna… Silenzziosa, che robba. 
+Mi domando, mirando la tua luce, 
+quale cazzo sia l’origine delle eruzioni di mari di basalti sulla tua superficie. 
+
+Luna… Mi crederai poco romantica. 
+Ma non e colpa mia se la razzionalita
+arde in me come fuoco caldo.
+Dimmi piuttosto, Oh Luna
+perché il tuo mantello e formato principalmente da olivina, ortopirossene e clinopirossene
+
+~ Enona Centata, Poesie scientifiche senza emozioni, 2057
+
+## SKETCH SUL CAFFÈ 
+
+È qui riportata una battuta molto in voga nei circoli romantici 2, frequentati da autori noti per la loro impossibilità nel capire le battute  più basilari e infantili possibili. 
+
+Un uomo entra in un caffè. Ma in realtà l'uomo non può entrare in una tazzina di caffè poiché il volume di una tazzina è di circa 50 ml mentre quello dell’uomo è di circa 72 litri, ossia 72.000 ml. La differenza dimostra l'impossibilità dell'uomo nell’entrare nel caffè. Ovviamente dando per scontato che con caffè s'intenda una tazzina e non un altro recipiente di volume maggiore: anche in quel caso, ci sono volumi e volumi. In una pentola di caffè, l'uomo non entrerebbe ma, in una vasca da bagno, forse sì. quest’ultima, però, non è abbastanza grande da produrre, all'ingresso del corpo, un suono di acqua smossa trascrivibile onomatopeicamente come “splash”. In quel caso, il volume del recipiente dovrebbe essere nettamente superiore a quello del corpo: si parla di piscine di caffè, oceani di caffè (è considerabile l'oceano recipiente?) o laghi di caffè. Bisogna anche considerare la temperatura: un uomo, entrato in un recipiente-abbastanza-grande di caffè, morirebbe per il calore. O forse no? La bevanda dovrebbe raggiungere , per essere gustosa, almeno gli 88°C. La tazzina dovrebbe aggirarsi sui 70°C. La temperatura tipica del corpo umano è 36-37°C. A 40-41, iniziano le lesioni al cervello e a 45°C la morte è quasi data per scontata. In questo caso si parla però di temperatura interna: abbiamo dato dunque dimostrazione dell'impossibilità di riempire il nostro stesso corpo completamente di caffè. Tuffarcisi dentro, inoltre, sarebbe ancora più difficile. Parlando di temperatura massima esterna, studi sperimentali dimostrano che è possibile superare i 50°C. Dunque, certamente, tuffarsi nel caffè bollente sarebbe pericoloso. Tuttavia, forse un paio di secondi, giusto il tempo di fare il suono, non sarebbero mortali per un uomo. Bisogna ora considerare però come trovare abbastanza caffè da riempire almeno una piscina. Una piscina interrata media di 8×4 metri, con una profondità media di 1,5 metri, richiede circa 48.000 litri. Questo numero equivale a 48.000.000 ml. Per riempire una piscina di caffè servirebbero dunque 960.000 tazzine dal volume di 50 ml. Si tratta di un numero notevole, dunque non credo sia possibile che un uomo normale, senza una pozione di fire resistance, possa tuffarsi in un grande recipiente di caffè come una piscina emettendo un suono come “splash”: questo è affermabile per l'impossibilità di reperire così tanto caffè da riempire una vasca e dall’intenso calore in grado di mettere in pericolo la vita dell'uomo. 
+
+~ E. Centata, Saggio sul Romanticismo 2, 2053
+
+## VITA DELL’AUTRICE
+
+Enona Centata muore nel 2065 alla veneranda età di trentacinque anni. La sua morte è avvolta nel mistero e numerose leggende tentano di spiegarla: si pensa avesse strani rapporti con la mafia e che, pochi giorni prima del suo decesso, uomini in nero le abbiamo dato un limone. Non parliamo del figurato modo per dire bacio con la lingua, ma di un vero e proprio agrume appoggiato cautamente sul suo zerbino. Questo gesto, nel linguaggio mafioso, potrebbe indicare di farsi una tisana agli agrumi, una spremuta rinfrescante o di morire. Inoltre, ad alimentare le dicerie sulla sua morte per mano della mafia, c'è un dettaglio insignificante: una lettera mandata da Armandino Cemento (il più importante boss siracusano degli anni sessanta del 2000) nella quale si leggeva il seguente testo: “Muori, per favore”. Ovviamente, questa lettera non prova niente di certo, infatti il messaggio è interpretabile in molti modi. Inoltre, è da notare l’educazione dei boss mafiosi (non mi si dica che sono scortesi) che chiedono anche “per favore”. C'è chi afferma che la casta siracusana discendente dal leggendario Sir Agusa fosse in qualche modo collusa con i gruppi terroristici di saraceni cibernetici che bombardarono Trieste e l’Italia nel 2080, ma questa è ovviamente l'idiozia più idioza che abbia mai sentito nella mia vita. Io non sono assolutamente mafioso o di parte, e nemmeno un po’ complottista, poiché per me la terra non è piatta ma ha la forma di un candelotto di dinamite. Ehy, lo sapevate? Nel linguaggio della mafia, trovarsi casa piena di dinamite potrebbe anche in quel caso significare morte imminente. Dopo questo approfondimento, torniamo a parlare di Enona Centata, dalla morte alla nascita. È conosciuta grazie alla sua irascibilità (fedina penale più sporca di un bagno non lavato con Ambipur, mi consiglia Vegeta) e per aver co-fondato il cosiddetto romanticismo 2, tra i primi movimenti “sequel” di movimenti già nati. Questi gruppi di autori sono conosciuti per ribaltare le norme e le costanti assunte dal gruppo di cui fanno il seguito. Questo è un gran giro di parole per dire che non erano originali. Nasce nel 2030, a Siracusa, da una famiglia di carcerati: il padre avvocato corrotto e la madre rapinatrice la fanno nascere in galera e la nascondono sotto un materasso per due anni per evitare che le guardie la portino via. Enona, a causa della sua bizzarra infanzia nascosta sotto un materasso logoro e nutrita con polvere e sbobba scaduta, diventa una bambina immune a ogni malattia ma profondamente traumatizzata. Liberata assieme ai genitori, che anche fuori dalla cella la nascondono, decide di studiare da autodidatta ma le mancano le basi: sceglie perciò per iniziare un libro semplice, ossia Analisi delle opere del più grande autore romantico (che non sono io, anche se sembra) di Mr. O’lilby. Grazie al libro diventa un genio ma continua a non capirci niente di grammatica. Fonda allora un movimento in cui la grammatica è superflua e, già alla giovane età di quindici anni, scrive un saggio chiamato Non serve sapere l'italiano se hai una buona idea (2045). Peccato che lei la buona idea non ce l'aveva, quindi il libro è semplicemente un ammasso di fogli bianchi. Inspiegabilmente però, la critica ama l’opera, definendo il “non avere alcuna idea” un'idea geniale. Ming-Ki On dirà del libro, dopo esser fuoriuscito dalla sua fase di finta morte: “Ao, regà? Ma siamo seri? frasi cinesi impossibili da trascrivere per la loro blasfemia” (che poi è anche il titolo dell’articolo, frasi cinesi impossibili da trascrivere per la loro blasfemia). Nel 2050, Enona compie vent’anni e vede i suoi genitori morire uccisi da Cemento Armando (boss mafioso siracusano padre di Armandino Cemento; la famiglia Cemento, rispetto a quella Centata, ha una win streak di 3/3). Enona allora tenta di vendicare i genitori infiltrandosi nella mafia siracusana scoprendo cose che non dovevano essere scoperte, come un segretissimo detersivo che pare pulisse più di Chantecler. Contemporaneamente all'ingresso nella mafia, Enona incontra i fratelli Asen o Osen Zakka, bulgari anch'essi amanti della grammatica scorretta. Enona, Asen e Osen decidono di fondare un movimento: il romanticismo 2. Enona pubblica, tra il 1950 e il 1960, poesie e manifesti appartenenti al suo gruppo di amici scrittori, come Saggio sul Romanticismo 2 (2053) e Poesie scientifiche senza emozioni (2057). Infine, nel 1965, muore inspiegabilmente (e ci si ricollega all’enigmatica morte narrata all’inizio).
+
+~ Mario Mafia, Romanticismo 2: resoconto, 2090
+
+# HAIKU ROMANTICO 2 
+
+Vado a L’Ondra
+È mi chiedo 
+Qual’e il segreto 
+
+~ Osen Zakka, O una pasione per la scritturra, 2055
+
+## ANAL-ISI DELL'HAIKU DI CUI SOPRA
+
+In questo tripudio di fonemi e bagno di rumori vagamente gutturali, Osen Zakka si muove come un preciso esperto senza lasciare nulla al caso. Si muove a destra, poi a sinistra, va in su e poi va anche in giù. Fa un salto, inoltre poi anche ne fa pure un altro, anche se rischia di scivolare, battere la testa e morire. Ma il rischio non è rischio per quelli che considerano l'errore come norma, giusto? Ancora meno per quelli che non conoscono l'errore, come Zakka e i suoi compagni Romanticisti 2. Le persone stanno troppo tempo ad intelletualizzare i propri problemi ed i propri sentimenti invece di poter rispondere con prontezza agli stimoli. L'ignoranza è una soluzione, la soluzione del Romanticismo 2; questo rende il movimento la versione più pura della letteratura mondiale fin da quando furono create le pitture rupestri, mere risposte all'istinto di sbattere le proprie mani piene di pigmento sulla parete della caverna. Qual è la soluzione che l'autore segue con il suo puro istinto inalterato? Quella di cercare Londra, simbolo evidente della moltitudine, della folla. Una così grande città potrà soddisfare i bisogni ancestrali del nostro eroe? Il suo istinto dice di sì e non possiamo ignorarlo e non dargli ragione. Siamo noi maggiori del nostro istinto? Lo siamo se la ragione ci porta solo ad ansia e depressione? Nessun animale troppo intelligente dimostra comportamenti simili: seguire solo l'istinto è la chiave verso la beatitudine totale. Con "vado" l'autore sembra dimostrare la sua decisione, ma non è affatto così: completamente guidato dall'istinto, sta solo registrando ciò che lo circonda, il poeta diventa mero spettatore delle sue azioni animali. Il poeta nel verso successivo "si chiede" ma non chiede per avere una risposta, non chiede per trovare una soluzione e applicarla, non chiede per usare la sua ragione. Zakka chiede come uno spettatore di un film che si chiede come andrà a finire: sa benissimo di non poter influenzare nulla di ciò che sta succedendo: la sua curiosità è puramente fine a se stessa. La ragione con cui ci ha dannato la natura viene confinata e repressa. Infine Zakka pone l'oggetto: "il segreto". Cos'è un segreto? Qualcosa che nessuno sa. Zakka si chiede il segreto ma sa benissimo di non poterlo sapere, dato che se lo venisse a sapere non sarebbe un segreto. Questo si collega alla figura dello spettatore che si chiede ad esempio qual è la storia di un personaggio del film, una storia che non verrà mai mostrata e non potrà mai conoscere. La mente crea ipotesi, ipotesi inutili che non possono scalfire il segreto. Forse qualcuno si starà chiedendo se Zakka vuole andare a Londra per chiedere alla gente se sanno qualcosa riguardo al segreto, ma non è affatto così, se ve lo state chiedendo non avete capito una mazza. Zakka nota di star andando a Londra e non può fare nulla se non seguire l'istinto che non sarà mai interessato a qualcosa di così astratto come il segreto. Se l'istinto non sarà mai curioso riguardo al segreto, Zakka non potrà mai farci nulla, può solo rimanere all'oscuro sapendo che l'istinto ha ragione nel voler rimanere all'oscuro. La scrittura libera la mente in maniera sicura, perchè la scrittura non ha un impatto su ciò che fa l'istinto.
+
+~ Joe Umano, Top 100 motivi per seguire l'istinto e abbandonare la ragione, 2076
+
+## HAIKU ROMANTICO 2 
+
+Roar roar Gr
+Arf gr roar roar 
+Grr roar roar
+
+~ Asen Zakka, L’istinto animale mi a concquistato, 2055
+
+# KANIEV PARTE PRIMA
+
+Kaniev fissava la zuppa nel suo piatto mentre faceva girare lentamente il cucchiaio per mescolarla. Era ancora troppo calda. Occasionalmente vedeva le luci a neon rimbalzare sulla superficie marrone quasi opaca di quella sbobba di fagioli. Quando volevo una vita più interessante non pensavo che avrebbe incluso questo - pensava, in silenzio, immerso nel brusio della mensa. A volte gli piaceva stare da solo in mezzo alle persone, si sentiva come uno studioso che prende appunti direttamente nell'habitat della specie che deve studiare. Altre volte quel contrasto fra voci e silenzio gli faceva ribollire il sangue e lo faceva cadere in una profonda depressione. È passata una settimana. Pensavo di essere unico qualche giorno fa, ma saremo almeno un centinaio qui. "Ehi come va? Perché sei qua da solo?" Elle lo fissava con quel suo stupido sguardo da idiota. "Non ho ancora fatto amicizie significative" rispose Kaniev, prendendo il suo pezzo di pane e strappandone un pezzo con i denti. Una cosa che non mi aspettavo qua era di trovare Elle. È come se quando io faccio qualcosa che mi fa sentire unico lei deve sempre esserci già arrivata prima. Era una delle truppe speciali già da due anni. Due anni ed io non me ne ero neanche accorto. "Beh, ci sono qua io se vuoi", disse Elle, sedendosi nel posto accanto a quello di Kaniev. Aveva ancora il piatto pieno. Sarà stata troppo impegnata a fare conoscenze e a parlare per mangiare. Le persone non le bastano mai, per me cinque amici sono già un impegno. Kaniev rispose a Elle grugnendo con la bocca piena di pane. Deglutì dopo qualche momento e disse: "Elle, so che dovrei farmi coraggio e baggianate del genere, ma ti va se mi introduci a qualche tuo amico? - Certo fra, quando ti pare. - Ti voglio bene Elle. - Anch'io fra." Odio ammetterlo ma in fondo la maggior parte degli amici che ho tutt'ora me li ha presentati lei e se voglio farmene alcuni qua è meglio se lascio stare l'orgoglio. Non riesco a sopportarla e allo stesso tempo siamo quasi inseparabili. "Ancora un quarto d'ora alla fine della pausa pranzo!" gracchiò la voce dall'altoparlante della sala. "Ti conviene sbrigarti Elle, non finirai mai in tempo. - Lasciami in pace." Ora la zuppa era tiepida e Kaniev si era stufato di aspettare. Voglio vedere se riesco ad usare anche qua qualche aspetto della mia mutazione. Kaniev fissò la sua mano destra, appoggiò il cucchiaio sul vassoietto e si concentrò su ciò che voleva ottenere. Le sue dita si ritrassero e il palmo della sua mano si spostò e cambiò la sua forma, fino a diventare una specie di coppa. al centro del palmo si formò un buco che Kaniev sentiva approfondirsi fino a raggiungere l'esofago, un lungo tubo dal polso allo stomaco. Cominciò quindi a versare la zuppa nella sua mano, come se fosse un imbuto. Elle vide il processo e non riusciva a distogliere lo sguardo. "Che schifo fra! Zio è disgustoso datti un contegno!" Elle sentiva che ogni progresso che aveva fatto nel buttare giù la sbobba stava per essere vanificato, ma riuscì a trattenersi. Kaniev rise in maniera sguaiata e rozza, una maniera che riservava solo per le situazioni quando Elle era seriamente a disagio. Onestamente non è niente male, non sento neanche il gusto dei fagioli. Terminata la zuppa Kaniev riappoggiò il piatto e riformò la sua mano. "Hai finito?" chiese Elle con uno sguardo pieno di rabbia. "Hai ragione non ho finito, per sbaglio ho due pollici, guarda attentamente mentre risolvo." Kaniev sapeva che Elle non sopportava quella roba. Infatti lei fece del suo meglio per guardare da un'altra parte mentre Kaniev muoveva il secondo pollice in giro per il dorso della mano, riuscendo infine a riassorbirlo. "Dai su andiamo che è quasi ora" disse Kaniev con uno sguardo divertito. Elle lo fulminò con uno sguardo che non era alquanto divertito. "Andiamo dai".
+
+~ Nonzo Ohnoza Tanista, "Racconti della buonanotte", 1978.
+
+# LETTERE
+
+24 Marzo 2060
+
+Perdonate, signor sindaco di Caltanissetta, il brusco arrivo di questa lettera letterale. Il mio nome deve rimanere ancora segreto, ma le scrivo in quanto pentito della mafia di Siracusa determinato nel rivelare le più terribili malefatte di questa banda che si muove nel buio. Le invierò altro, tutto a tempo debito. 
+
+30 Maggio 2065
+
+Ho assistito a un omicidio. Armandino Cemento, il boss di Siracusa, ha ucciso una spia, tale Enona Centata. Ho paura. 
+
+56 Agosto 2073 
+
+Sto scoprendo cose sulla vita di Armandino Cemento. Vive ancora con la mamma e dice che deve lasciarmi dei limoni fuori la porta, è proprio un briccone. Mi piace un po’ stare qui, sono tutti simpatici. 
+
+32 Gennaio 2079
+
+A voi, signor sindaco di Caltanissetta, porto notizie allarmanti. Le spiego meglio la questione: da anni si parla di uno scontro più o meno tenuto nascosto tra le mafie di Caltanissetta (per l'appunto) e di Siracusa. Ho deciso di investigare per conto mio infiltrandomi nella mafia di Siracusa, più nello specifico nella casta guidata dalla famiglia Cemento. Le mie scoperte potrebbero mettere a repentaglio la mia vita ma i loro piani metteranno in pericolo la vostra. Saraceni. Robotici. Pare vivano nascosti nelle fogne e si nutrano solo di coop pepsi. Vivono la loro vita potenziandosi all'infinito, sostituendo arti con parti meccaniche. Ora vogliono uscire dai loro buchi maleodoranti, distruggere la nostra penisola e diventarne padroni. Per questo piano, hanno trovato come alleati gli uomini della mafia siracusana. Dispongono di armi distruttive, bombe; pare abbiano sintetizzato un detersivo che pulisce più di Chantecler.
+
+Giorno sconosciuto, 2080
+
+Arriveranno, saracyborg e mafiosi. Il ponte sullo stretto è in pericolo. Comunque tutto molto interessante (come disse il poeta Rovazzi), sarebbe da farci una poesia tipo futurista ma 2
+
+~ Karl Ostuni, Lettere rinvenute dall’apocalisse, Titano, 2892
+
+## REGISTRAZIONI AUDIO
+
+N1: DATATA 8 SETTEMBRE 2080, (precisione della data: ± 70 anni)
+
+Voce maschile: Diablo dice: "Matteo ma tu pippi cocaina?" No Diablo, non pippo cocaina.
+
+TERMINE REGISTRAZIONE
+
+N2: DATATA 14 DICEMBRE 2650, (precisione della data: ± 15 anni)
+
+Voce femminile: Ming-Ki On non farlo, così esploderai prima del previsto!
+Presumibilmente Ming-Ki: Non mi dile cosa fale!
+
+TERMINE REGISTRAZIONE
+
+~ Karl Ostuni, Audio rinvenuti dall'apocalisse, Titano, 2892
+
+## INIZIO
+
+Un tempo c'erano 4 Esseri, due di luce e due di tenebra. Abbiamo poche informazioni a riguardo e non sono molto attendibili (rituali sciamanici per comunicare con gli ancestrali). Gli Esseri erano onnipotenti, crearono il Sole, la Luna e il piano iniziale. Era un oggetto liscio e privo di qualsiasi altra cosa, la notte e il giorno passavano, ma in nessun modo il loro passaggio poteva venire misurato. Gli Esseri crearono gli Originali, che poterono sentire la notte e il giorno. Gli Originali non avevano occhi, orecchie, oppure un corpo, potevano solo esistere e sentire nel profondo. Gli Esseri si fermarono e rimasero tali per miliardi e miliardi di anni, lasciando gli Originali in una prigione d'immortalità, a sentire il tempo scorrere per un tempo inconcepibile. Infine gli Esseri si risvegliarono e crearono i Primi Ancestrali, consumando la loro anima. I Primi erano rozzi aggregamenti di forme geometriche pure. Il loro potere era immisurabile, popolarono il piano di forme in loro immagine e lì vissero per miliardi di anni. Gli Ancestrali scoprirono la guerra e tutti si distrussero, lasciando forme grezze e impure. Le loro anime si unirono in un unico Primo Dio, detto PD. PD osservò il piano e lo odiò. Distrusse ogni forma pura rimanente, ma non gli bastava. Distrusse tutto il resto e trasformò tutto in particelle minuscole e indivisibili. Non c'era più nulla nell'universo di infinito. PD provò a cancellare la materia, ma potè solo concentrarla in un punto unico. L'animo di Dio non era abbastanza potente e il punto esplose, decomponendo il suo creatore. Dal punto nacquero i corpi celesti e essi, contaminati dall'animo, originarono la vita. Le forze della natura erano vive e incontrollabili a quei tempi, la Terra era il luogo dove l'anima si era concentrata di più. Si formarono I Grandi Signori della Terra, i primi padroni. Ricordarono gli Esseri e modellarono un nuovo Sole ed una nuova Luna, resero la Terra abbastanza sferica da sembrare piana. Non ricordarono gli Originali.
+
+~ Karl Ostuni, Storia totale, Titano, 2872
+
+## INTERVISTA A KARL OSTUNI
+
+Buongiorno a tutti ascoltatori! Oggi con noi abbiamo un ospite d'eccezione riconosciuto in tutto il pianeta per le sue poliedriche abilità e per i suoi importanti studi: lo storico Karl Ostuni! Ditemi un po’, Karl Ostuni: pare che voi siate specializzato nell’ormai andata civiltà umana, ci potete raccontare l’origine di questa passione? Come mai proprio quei vermi inetti degli umani così tanto stupidi da farsi esplodere da soli?
+
+Secondo le mie ricerche un certo Ming-Ki è il responsabile, oppure è colpa della mafia, il problema nasce sempre quando il potere è troppo concentrato. Secondo altre ipotesi potrebbe essere stata una guerra nucleare ma non credo proprio.
+
+Quindi Tanista aveva capito tutto dall'inizio?
+
+Tanista era satanista, Satana sono praticamente gli Originali che sono stra arrabbiati perché sono lì da miliardi di anni a non fare nulla se non percepire il tempo. Tanista vuole diventare un Originale e ce la fa (muore inspiegabilmente).
+
+Conosce la ricetta originale della Coop Cola?
+
+Purtroppo è andata perduta e non ne ho nessuna scorta in cantina.
+
+Di tutti i poeti da voi citati, con quale vi sentite più in linea e quale con le sue opere si è più avvicinato allo scoprire il segreto della vita, dell'universo e di tutto il resto?
+
+Per me è impossibile dire di essermi avvicinato al pensiero di uno qualsiasi di questi personaggi, sono troppo antichi e avevano una cultura troppo diversa. Forse Il più attuale è Mr. O'lilby, per il suo ruolo di mentore che può ispirare ancora molte altre persone. Tanista senza dubbio ci azzeccava sul segreto dell'universo.
+
+Pare che nel periodo che va dal 2010 al 2020, sulla Terra, un autore dal nome di Lorenzo Ostuni (o Favij) abbia pubblicato un gran numero di importanti opere audiovisive; voi avete qualche parentela con quest’uomo?
+
+Non ho nulla a che fare con quel pezzente, mi dispiace portare il suo cognome. In realtà fu un errore all'anagrafe, i miei antenati migrando dovettero registrare i loro nomi e non sapendo bene il titano lo scrissero erroneamente. Il mio cognome sarebbe Bevilacqua.
+
+Capisco, è molto affascinante. Una vostra nota opera è la raccolta Audio rinvenuti dall’apocalisse del 2892: ce ne può parlare? Cosa rappresentano questi audio? 
+
+Questi sono reperti storici di inestimabile valore, ascoltabili ancora oggi su Spotify, cercate il podcast "Audio rinvenuti dall'apocalisse". Raccontano di un mondo diverso, della vita sulla Terra e sono parte fondante della mia teoria su Ming-Ki il distruttore di mondi.
+
+E ora, messer Karl Ostuni, le pongo davanti un’ultima semplice domanda. Alla luce dell'ontologica indeterminatezza dell'essere in quanto tale, e considerando la presunta aporeticità della dialettica esistenziale in relazione al concetto di identità post-metafisica nel contesto di un ipotetico panpsichismo quantistico—che, ricordiamo, dissolve la dicotomia gnoseologica tra soggetto e oggetto in favore di una coscienza distribuita pleromaticamente nel campo semiotico dell'intersoggettività ontica—come possiamo problematizzare l'istanza deontologica dell’agire etico se essa è inficiata da una performatività inconsapevole del noumeno kantiano travestito da simulacro baudrillardiano?
+
+Sì anche a me piace il gelato al cioccolato, ma il mio preferito è quello al fiordilatte. Non ascoltate chi dice di preferire il gelato alla frutta, non ti crede nessuno.
+
+Vi ringraziamo infinitamente per le brillanti risposte e speriamo che uno storico così accurato possa permettere a ogni futura forma di vita di appassionarsi alla storia e all’arte. È stato un onore avervi con noi; da Mohammad Re è tutto, lasciate una zampata sul mi piace e toccate la campanellina per altri contenuti simili. Raggiungiamo le trentasei milioni di miliardi di visualizzazioni e intervisterò anche quel coso informe che vaga nello spazio senza meta. 
+
+~ Mohammad Re, Intervista a Karl Ostuni, Titano, 2873
+
+# COTOLI DI TIDA
+
+Fine (Ossia la conclusione (Ossia potete andare (Ossia non ci sono post credit sparite))) 
+
+Lingua originale: Lingua dei Segni
+Paese di produzione:Paese di produzione: Veneto 
+Anno: Sì
+Durata: 2591 minuti 
+Rapporto: 1,85:1
+Genere: drammatico, molto drammatico
+Regia: John Regia
+Soggetto: John Soggetto
+Predicato verbale: Bud Spencer 
+Attributo: Terence Hill
+Sceneggiatura: Manuel Penco Jr. e Manuel Penco Sr., Marco Polo
+Produttore: Ettóre Produ
+Casa di produzione: [REDATTO]
+Distribuzione in italiano: Sì
+Fotografia: John Travolta
+Montaggio: Carlo Piedi
+Musiche: Claudio Baglioni, Thunfischsperma (Band death metal tedesca), Skrillex, John Travolta
+Scenografia: Salvatore Aranzulla, Distruttore Seminalluz 
+Costumi: John costume, Pippo Baudo
+Trucco: Non c'è 
+Inganno: Non c'è 
+
+Interpreti e personaggi
+Terence Hill: Terence Hill
+Bud Spencer: Bud Spencer
+John Capo: il Capo
+Dr. Dottore: il Dottore
+Patty Kiari: Liza
+Amy Cinzia Lunga: Se stessa
+Jason David Frank: White Ranger
+Steve Cardenas: Red Ranger
+David Yost: Blue Ranger
+Johnny Yong Bosch: Black Ranger
+Amy Jo Johnson: Pink Ranger
+Karan Ashley: Yellow Ranger 
+Paganini: Se stesso
+Attila l’unno, flagello di Dio: Attila 
+Alessandro Barbero: Geremia
+Angelo Arcidebolo: direttore del cous cous
+John Capo: capo dei motociclati
+Sylvester Stallone: pugile (Rocky IV)
+[REDATTO]: [REDATTO]
+
+Doppiatori italiani
+Manuel Penco: Kid
+Padre Penco: Ben
+Panuel Menco: il Dottore
+Jojo Penco: Il Capo
+Miguel Penco: Attila
+Saverio Penco: Geremia
+Amerigo Penco: direttore del cous cous
+Romano Penco: capo dei motociclati
+Luciano Penco: pugile
+Ringraziamenti speciali a: 
+Coda (Per averci prestato i suoi titoli)
+
+## BANGARANG
+
+Shouts to all my lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+We rowdy
+Shouts to all my lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+We rowdy
+Shouts to all my lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+We rowdy
+Shouts to all my lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+Bangarang (bass)
+Bangarang
+You feel the
+Bangarang
+You feel the (bass)
+Bangarang
+You feel the
+Bangarang
+You feel the (bass)
+Lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+We rowdy
+Shouts to all my lost boys
+Shout-shout-shout-shout-shout-shouts to all my lost boys
+Bangarang
+
+Antologia scritta da Karl Ostuni, tutti i diritti riservati. Karl Ostuni fu uno storico proveniente da Titano, formato in realtà da [REDATTO] e [REDATTO] uno sulle spalle dell'altro e con un lungo cappotto addosso.
